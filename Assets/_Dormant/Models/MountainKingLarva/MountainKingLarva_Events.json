@@ -1,0 +1,496 @@
+{
+ "fps": 30,
+ "clips": [
+  {
+   "name": "Larva_Walk",
+   "frames": 21,
+   "loop": true,
+   "nominalSpeed": 1.5,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Footstep",
+     "arg": "HindL"
+    },
+    {
+     "frame": 5,
+     "name": "Footstep",
+     "arg": "ForeR"
+    },
+    {
+     "frame": 10,
+     "name": "Footstep",
+     "arg": "HindR"
+    },
+    {
+     "frame": 16,
+     "name": "Footstep",
+     "arg": "ForeL"
+    }
+   ]
+  },
+  {
+   "name": "Larva_Run",
+   "frames": 15,
+   "loop": true,
+   "nominalSpeed": 5.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Footstep",
+     "arg": "ForeL"
+    },
+    {
+     "frame": 0,
+     "name": "Footstep",
+     "arg": "HindR"
+    },
+    {
+     "frame": 7,
+     "name": "Footstep",
+     "arg": "HindL"
+    },
+    {
+     "frame": 8,
+     "name": "Footstep",
+     "arg": "ForeR"
+    }
+   ]
+  },
+  {
+   "name": "Larva_Sprint",
+   "frames": 12,
+   "loop": true,
+   "nominalSpeed": 9.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Footstep",
+     "arg": "HindL"
+    },
+    {
+     "frame": 6,
+     "name": "Footstep",
+     "arg": "ForeL"
+    },
+    {
+     "frame": 6,
+     "name": "Footstep",
+     "arg": "ForeR"
+    },
+    {
+     "frame": 11,
+     "name": "Footstep",
+     "arg": "HindR"
+    }
+   ]
+  },
+  {
+   "name": "Larva_Stalk",
+   "frames": 30,
+   "loop": true,
+   "nominalSpeed": 1.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Footstep",
+     "arg": "HindL"
+    },
+    {
+     "frame": 8,
+     "name": "Footstep",
+     "arg": "ForeR"
+    },
+    {
+     "frame": 15,
+     "name": "Footstep",
+     "arg": "HindR"
+    },
+    {
+     "frame": 22,
+     "name": "Footstep",
+     "arg": "ForeL"
+    }
+   ]
+  },
+  {
+   "name": "Larva_TurnL",
+   "frames": 18,
+   "loop": true,
+   "nominalSpeed": 0.4,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Footstep",
+     "arg": "HindL"
+    },
+    {
+     "frame": 4,
+     "name": "Footstep",
+     "arg": "ForeL"
+    },
+    {
+     "frame": 9,
+     "name": "Footstep",
+     "arg": "HindR"
+    },
+    {
+     "frame": 14,
+     "name": "Footstep",
+     "arg": "ForeR"
+    }
+   ]
+  },
+  {
+   "name": "Larva_TurnR",
+   "frames": 18,
+   "loop": true,
+   "nominalSpeed": 0.4,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Footstep",
+     "arg": "HindL"
+    },
+    {
+     "frame": 4,
+     "name": "Footstep",
+     "arg": "ForeL"
+    },
+    {
+     "frame": 9,
+     "name": "Footstep",
+     "arg": "HindR"
+    },
+    {
+     "frame": 14,
+     "name": "Footstep",
+     "arg": "ForeR"
+    }
+   ]
+  },
+  {
+   "name": "Larva_Idle",
+   "frames": 60,
+   "loop": true,
+   "nominalSpeed": 0.0,
+   "events": []
+  },
+  {
+   "name": "Larva_ClawR",
+   "frames": 31,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Telegraph",
+     "arg": "ClawR"
+    },
+    {
+     "frame": 9,
+     "name": "Commit",
+     "arg": "ClawR"
+    },
+    {
+     "frame": 11,
+     "name": "HitboxOn",
+     "arg": "ClawR"
+    },
+    {
+     "frame": 16,
+     "name": "HitboxOff",
+     "arg": "ClawR"
+    },
+    {
+     "frame": 16,
+     "name": "Recover",
+     "arg": ""
+    },
+    {
+     "frame": 13,
+     "name": "Vocal",
+     "arg": "Hiss"
+    }
+   ]
+  },
+  {
+   "name": "Larva_ClawL",
+   "frames": 31,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Telegraph",
+     "arg": "ClawL"
+    },
+    {
+     "frame": 9,
+     "name": "Commit",
+     "arg": "ClawL"
+    },
+    {
+     "frame": 11,
+     "name": "HitboxOn",
+     "arg": "ClawL"
+    },
+    {
+     "frame": 16,
+     "name": "HitboxOff",
+     "arg": "ClawL"
+    },
+    {
+     "frame": 16,
+     "name": "Recover",
+     "arg": ""
+    },
+    {
+     "frame": 13,
+     "name": "Vocal",
+     "arg": "Hiss"
+    }
+   ]
+  },
+  {
+   "name": "Larva_Bite",
+   "frames": 43,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Telegraph",
+     "arg": "Bite"
+    },
+    {
+     "frame": 2,
+     "name": "MouthOpen",
+     "arg": "1"
+    },
+    {
+     "frame": 17,
+     "name": "Commit",
+     "arg": "Bite"
+    },
+    {
+     "frame": 19,
+     "name": "HitboxOn",
+     "arg": "Jaw"
+    },
+    {
+     "frame": 23,
+     "name": "HitboxOff",
+     "arg": "Jaw"
+    },
+    {
+     "frame": 22,
+     "name": "MouthOpen",
+     "arg": "0"
+    },
+    {
+     "frame": 23,
+     "name": "Recover",
+     "arg": ""
+    },
+    {
+     "frame": 5,
+     "name": "Vocal",
+     "arg": "Hiss"
+    }
+   ]
+  },
+  {
+   "name": "Larva_TailSweepL",
+   "frames": 36,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Telegraph",
+     "arg": "TailL"
+    },
+    {
+     "frame": 11,
+     "name": "Commit",
+     "arg": "TailL"
+    },
+    {
+     "frame": 12,
+     "name": "HitboxOn",
+     "arg": "Tail"
+    },
+    {
+     "frame": 18,
+     "name": "HitboxOff",
+     "arg": "Tail"
+    },
+    {
+     "frame": 18,
+     "name": "Recover",
+     "arg": ""
+    }
+   ]
+  },
+  {
+   "name": "Larva_TailSweepR",
+   "frames": 36,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Telegraph",
+     "arg": "TailR"
+    },
+    {
+     "frame": 11,
+     "name": "Commit",
+     "arg": "TailR"
+    },
+    {
+     "frame": 12,
+     "name": "HitboxOn",
+     "arg": "Tail"
+    },
+    {
+     "frame": 18,
+     "name": "HitboxOff",
+     "arg": "Tail"
+    },
+    {
+     "frame": 18,
+     "name": "Recover",
+     "arg": ""
+    }
+   ]
+  },
+  {
+   "name": "Larva_LeapWindup",
+   "frames": 21,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Telegraph",
+     "arg": "Leap"
+    },
+    {
+     "frame": 2,
+     "name": "Vocal",
+     "arg": "Screech"
+    },
+    {
+     "frame": 20,
+     "name": "Commit",
+     "arg": "Leap"
+    }
+   ]
+  },
+  {
+   "name": "Larva_LeapAir",
+   "frames": 14,
+   "loop": true,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "HitboxOn",
+     "arg": "Leap"
+    }
+   ]
+  },
+  {
+   "name": "Larva_LeapLand",
+   "frames": 18,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 0,
+     "name": "Land",
+     "arg": ""
+    },
+    {
+     "frame": 3,
+     "name": "HitboxOff",
+     "arg": "Leap"
+    },
+    {
+     "frame": 6,
+     "name": "Recover",
+     "arg": ""
+    }
+   ]
+  },
+  {
+   "name": "Larva_HitR",
+   "frames": 10,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 1,
+     "name": "Vocal",
+     "arg": "Pain"
+    }
+   ]
+  },
+  {
+   "name": "Larva_HitL",
+   "frames": 10,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 1,
+     "name": "Vocal",
+     "arg": "Pain"
+    }
+   ]
+  },
+  {
+   "name": "Larva_Stagger",
+   "frames": 24,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 1,
+     "name": "Vocal",
+     "arg": "Pain"
+    },
+    {
+     "frame": 22,
+     "name": "Recover",
+     "arg": ""
+    }
+   ]
+  },
+  {
+   "name": "Larva_DeathSide",
+   "frames": 45,
+   "loop": false,
+   "nominalSpeed": 0.0,
+   "events": [
+    {
+     "frame": 1,
+     "name": "Vocal",
+     "arg": "Death"
+    },
+    {
+     "frame": 28,
+     "name": "Land",
+     "arg": ""
+    },
+    {
+     "frame": 44,
+     "name": "DeathDone",
+     "arg": ""
+    }
+   ]
+  }
+ ]
+}

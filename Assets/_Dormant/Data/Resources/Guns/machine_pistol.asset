@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51ae5a2ccb725ef4dbcd297f5342468e, type: 3}
+  m_Name: machine_pistol
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.GunDefinition
+  id: machine_pistol
+  displayName: Ashen Machine Pistol
+  bodyStyle: 2
+  colorFamily: 3
+  primaryColor: {r: 0.76, g: 0.35, b: 0.16, a: 1}
+  metalColor: {r: 0.28, g: 0.18, b: 0.13, a: 1}
+  gripColor: {r: 0.17, g: 0.1, b: 0.08, a: 1}
+  accentColor: {r: 1, g: 0.45, b: 0.12, a: 1}
+  damage: 13
+  range: 60
+  falloffStart: 12
+  falloffEnd: 40
+  minDamageFactor: 0.45
+  headshotMultiplier: 1.5
+  pellets: 1
+  fireMode: 1
+  burstCount: 3
+  magazineSize: 24
+  reserveAmmo: 120
+  fireInterval: 0.065
+  reloadSeconds: 1.6
+  spreadHip: 2.2
+  spreadAds: 2.2
+  spreadMove: 2.5
+  bloomPerShot: 0.25
+  recoilPitch: 0.45
+  recoilYaw: 0.35
+  moveSpeedFactor: 1
+  hasScope: 0
+  sniperScope: 0
+  scopeFov: 14
+  scopeLookScale: 0.3
+  scopedDamageBonus: 1
+  soundPitch: 1.18
+  shotSoundVariant: burst
+  isMelee: 0

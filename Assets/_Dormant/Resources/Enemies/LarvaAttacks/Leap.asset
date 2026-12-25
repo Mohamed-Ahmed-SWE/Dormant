@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0f151e15e79fa44ca2fed1feda701c3, type: 3}
+  m_Name: Leap
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Enemies.LarvaAttack
+  state: LeapWindup
+  kind: 1
+  hitboxes:
+  - Leap
+  zone: 0
+  minRange: 4
+  maxRange: 7
+  maxAngle: 30
+  weight: 35
+  cooldown: 6
+  totalFrames: 21
+  commitFrame: 19
+  activeStart: 0
+  activeEnd: 0
+  trackSpeed: 240
+  lockedTurn: 20
+  moveDistance: 0
+  moveStart: 0
+  moveEnd: 0
+  damage: 2
+  knockback: 1.2
+  hitStopMs: 100
+  cameraShake: 0.1
+  airTime: 0.45
+  arcHeight: 1.1
+  missRecovery: 1.2
+  mouthVulnerableInTelegraph: 0

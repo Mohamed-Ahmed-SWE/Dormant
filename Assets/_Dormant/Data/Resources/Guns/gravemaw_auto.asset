@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51ae5a2ccb725ef4dbcd297f5342468e, type: 3}
+  m_Name: gravemaw_auto
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.GunDefinition
+  id: gravemaw_auto
+  displayName: Gravemaw Auto-Shotgun
+  bodyStyle: 10
+  colorFamily: 1
+  primaryColor: {r: 0.55, g: 0.24, b: 0.2, a: 1}
+  metalColor: {r: 0.23, g: 0.16, b: 0.16, a: 1}
+  gripColor: {r: 0.22, g: 0.11, b: 0.09, a: 1}
+  accentColor: {r: 0.85, g: 0.25, b: 0.16, a: 1}
+  damage: 8
+  range: 38
+  falloffStart: 5
+  falloffEnd: 20
+  minDamageFactor: 0.15
+  headshotMultiplier: 1.2
+  pellets: 6
+  fireMode: 0
+  burstCount: 3
+  magazineSize: 8
+  reserveAmmo: 40
+  fireInterval: 0.32
+  reloadSeconds: 2.8
+  spreadHip: 4.8
+  spreadAds: 4.8
+  spreadMove: 1.5
+  bloomPerShot: 0
+  recoilPitch: 3
+  recoilYaw: 0.7
+  moveSpeedFactor: 1
+  hasScope: 0
+  sniperScope: 0
+  scopeFov: 14
+  scopeLookScale: 0.3
+  scopedDamageBonus: 1
+  soundPitch: 1
+  shotSoundVariant: shotgun
+  isMelee: 0

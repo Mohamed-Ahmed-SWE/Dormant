@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33ddbd4190d4bbc44a9edf717448e091, type: 3}
+  m_Name: ashen_pistol
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Items.MemoryDefinition
+  id: ashen_pistol
+  displayName: Ashen Pistol
+  rank: 0
+  tier: 2
+  type: 3
+  description: A pistol of grey ash and old iron. It fires what remains of the dead, so the dead never stop paying for it.
+  enchantments:
+  - name: Soulbound Rounds
+    description: Each bullet is a sliver of your own essence.
+  requirements:
+  - stat: 4
+    value: 4
+  bonusDamage: 0
+  bonusMaxHealth: 0
+  essenceGainBonus: 0
+  toolEffect: 2

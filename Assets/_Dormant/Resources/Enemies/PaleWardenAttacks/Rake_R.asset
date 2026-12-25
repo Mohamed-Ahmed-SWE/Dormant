@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b308f512b537bd469264b1e74f2e4c0, type: 3}
+  m_Name: Rake_R
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Enemies.WardenAttack
+  animatorId: 2
+  clipState: Rake_R
+  zone: 0
+  minRange: 0
+  maxRange: 2.7
+  maxAngle: 45
+  weight: 20
+  conditionalWeight: 0
+  cooldown: 0.1
+  telegraphFrames: 10
+  activeFrames: 4
+  recoveryFrames: 14
+  trackUntilFrame: 10
+  trackSpeed: 540
+  activeTrackSpeed: 170
+  moveDistance: 0.8
+  moveStartFrame: 8
+  moveEndFrame: 13
+  moveScalesToTarget: 0
+  damage: 1
+  knockback: 0
+  hitStopMs: 70
+  cameraShake: 0
+  shockwaveRadius: 0
+  shockwaveDamage: 0
+  whiffStaggers: 0
+  variableGap: 0
+  gapStartFrame: 16
+  gapEndFrame: 26
+  canExtendToThird: 0

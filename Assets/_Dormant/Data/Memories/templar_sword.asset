@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33ddbd4190d4bbc44a9edf717448e091, type: 3}
+  m_Name: templar_sword
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Items.MemoryDefinition
+  id: templar_sword
+  displayName: Drowned Templar's Sword
+  rank: 0
+  tier: 3
+  type: 0
+  description: The sword of a templar who held the chapel gate until the tide rose over him.
+  enchantments:
+  - name: Tide-Tempered
+    description: Each strike draws 10% more essence.
+  requirements:
+  - stat: 0
+    value: 9
+  - stat: 1
+    value: 6
+  bonusDamage: 5
+  bonusMaxHealth: 0
+  essenceGainBonus: 0.1
+  toolEffect: 0

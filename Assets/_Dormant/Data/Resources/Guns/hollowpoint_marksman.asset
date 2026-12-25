@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51ae5a2ccb725ef4dbcd297f5342468e, type: 3}
+  m_Name: hollowpoint_marksman
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.GunDefinition
+  id: hollowpoint_marksman
+  displayName: Hollowpoint Marksman
+  bodyStyle: 5
+  colorFamily: 0
+  primaryColor: {r: 0.62, g: 0.64, b: 0.7, a: 1}
+  metalColor: {r: 0.2, g: 0.21, b: 0.25, a: 1}
+  gripColor: {r: 0.28, g: 0.16, b: 0.09, a: 1}
+  accentColor: {r: 1, g: 0.42, b: 0.12, a: 1}
+  damage: 55
+  range: 280
+  falloffStart: 80
+  falloffEnd: 220
+  minDamageFactor: 0.8
+  headshotMultiplier: 2
+  pellets: 1
+  fireMode: 0
+  burstCount: 3
+  magazineSize: 8
+  reserveAmmo: 40
+  fireInterval: 0.45
+  reloadSeconds: 2.4
+  spreadHip: 5
+  spreadAds: 0.05
+  spreadMove: 3.5
+  bloomPerShot: 1.2
+  recoilPitch: 2.2
+  recoilYaw: 0.3
+  moveSpeedFactor: 1
+  hasScope: 1
+  sniperScope: 1
+  scopeFov: 10
+  scopeLookScale: 0.3
+  scopedDamageBonus: 1
+  soundPitch: 0.8
+  shotSoundVariant: rifle
+  isMelee: 0

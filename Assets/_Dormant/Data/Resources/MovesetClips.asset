@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f93e6e9acc78c6843bd57b0c3fb4c46b, type: 3}
+  m_Name: MovesetClips
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.MovesetClips
+  idle: {fileID: -203655887218126122, guid: 23b95ca66cb5d794cbe9b1673e9b3f94, type: 3}
+  bodyBlock: {fileID: -203655887218126122, guid: 9162bcc29986bd8498e2b48c42a9b4b4, type: 3}
+  doubleDaggerStab: {fileID: -203655887218126122, guid: b15f3316c3adacf4ebb54cb3710aa57a, type: 3}
+  firingRifle: {fileID: -203655887218126122, guid: c21045ea96b6fae4fb669fe1c883c6e4, type: 3}
+  headbutt: {fileID: -203655887218126122, guid: 31a0d8f0110468c47a2271ed42779a7e, type: 3}
+  dance: {fileID: -203655887218126122, guid: 4d3c2342ed6d75d4892f6027043c4cfa, type: 3}
+  hurricaneKick: {fileID: -203655887218126122, guid: b27a0a50104998a41a9c9bfe170da12b, type: 3}
+  reloading: {fileID: -203655887218126122, guid: b4b6121ec2344684b87e127f4d15aa05, type: 3}
+  runBackwards: {fileID: -203655887218126122, guid: ac1d4b633828be649af846cef1f0dbea, type: 3}
+  slowJogBackwards: {fileID: -203655887218126122, guid: 386030d8d3340144090ef65a523a731c, type: 3}
+  magicAttack: {fileID: -203655887218126122, guid: d3f15d1b801f455499feae59ec329f4d, type: 3}
+  dodgeForward: {fileID: -203655887218126122, guid: 3e014a8d31f0c3e4682d98506af69f70, type: 3}
+  strafing: {fileID: -203655887218126122, guid: d4841438b2fd94f4993195a6191bd57d, type: 3}
+  throwGrenade: {fileID: -203655887218126122, guid: 464439379f05e39409a663f05297ceb3, type: 3}
+  death: {fileID: -203655887218126122, guid: d4558f2c2c5f039498c64f324355f6b0, type: 3}
+  hitReaction: {fileID: -203655887218126122, guid: 73b29da587c6c2744be2e71d2167551f, type: 3}

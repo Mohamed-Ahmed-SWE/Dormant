@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b308f512b537bd469264b1e74f2e4c0, type: 3}
+  m_Name: DoubleRake
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Enemies.WardenAttack
+  animatorId: 3
+  clipState: DoubleRake
+  zone: 0
+  minRange: 0
+  maxRange: 2.9
+  maxAngle: 35
+  weight: 30
+  conditionalWeight: 0
+  cooldown: 0.3
+  telegraphFrames: 12
+  activeFrames: 18
+  recoveryFrames: 20
+  trackUntilFrame: 10
+  trackSpeed: 450
+  activeTrackSpeed: 170
+  moveDistance: 1.2
+  moveStartFrame: 10
+  moveEndFrame: 28
+  moveScalesToTarget: 0
+  damage: 1
+  knockback: 0
+  hitStopMs: 70
+  cameraShake: 0
+  shockwaveRadius: 0
+  shockwaveDamage: 0
+  whiffStaggers: 0
+  variableGap: 1
+  gapStartFrame: 16
+  gapEndFrame: 26
+  canExtendToThird: 1

@@ -1,0 +1,10 @@
+{
+  "heightmap": "FN_Height.raw",
+  "format": "uint16 little endian, row-major, row 0 = Blender y=-half, col 0 = Blender x=-half",
+  "resolution": 1025,
+  "mask": "FN_Mask.raw (uint8, 2 channels R=trampled G=paving, same orientation)",
+  "mask_resolution": 1024,
+  "half_size": 420.0,
+  "min_z": -150.0,
+  "max_z": 203.80673038043764
+}

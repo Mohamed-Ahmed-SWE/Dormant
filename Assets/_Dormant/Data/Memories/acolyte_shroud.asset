@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 33ddbd4190d4bbc44a9edf717448e091, type: 3}
+  m_Name: acolyte_shroud
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Items.MemoryDefinition
+  id: acolyte_shroud
+  displayName: Acolyte's Shroud
+  rank: 0
+  tier: 2
+  type: 1
+  description: Grey cloth worn by the chapel's acolytes. It smells of incense and seawater.
+  enchantments:
+  - name: Quiet Step
+    description: Footsteps in this shroud make no sound.
+  requirements:
+  - stat: 2
+    value: 5
+  bonusDamage: 0
+  bonusMaxHealth: 1
+  essenceGainBonus: 0
+  toolEffect: 0

@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2b308f512b537bd469264b1e74f2e4c0, type: 3}
+  m_Name: OverheadCrush
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Enemies.WardenAttack
+  animatorId: 5
+  clipState: OverheadCrush
+  zone: 0
+  minRange: 0
+  maxRange: 2.8
+  maxAngle: 40
+  weight: 15
+  conditionalWeight: 35
+  cooldown: 1
+  telegraphFrames: 20
+  activeFrames: 5
+  recoveryFrames: 26
+  trackUntilFrame: 18
+  trackSpeed: 300
+  activeTrackSpeed: 0
+  moveDistance: 0
+  moveStartFrame: 0
+  moveEndFrame: 0
+  moveScalesToTarget: 0
+  damage: 2
+  knockback: 0
+  hitStopMs: 110
+  cameraShake: 0.15
+  shockwaveRadius: 2.5
+  shockwaveDamage: 1
+  whiffStaggers: 1
+  variableGap: 0
+  gapStartFrame: 16
+  gapEndFrame: 26
+  canExtendToThird: 0

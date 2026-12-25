@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 51ae5a2ccb725ef4dbcd297f5342468e, type: 3}
+  m_Name: shotgun
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.GunDefinition
+  id: shotgun
+  displayName: Bonebreak Shotgun
+  bodyStyle: 3
+  colorFamily: 2
+  primaryColor: {r: 0.78, g: 0.72, b: 0.58, a: 1}
+  metalColor: {r: 0.35, g: 0.33, b: 0.29, a: 1}
+  gripColor: {r: 0.16, g: 0.13, b: 0.1, a: 1}
+  accentColor: {r: 0.9, g: 0.65, b: 0.27, a: 1}
+  damage: 11
+  range: 45
+  falloffStart: 6
+  falloffEnd: 22
+  minDamageFactor: 0.15
+  headshotMultiplier: 1.3
+  pellets: 8
+  fireMode: 0
+  burstCount: 3
+  magazineSize: 6
+  reserveAmmo: 30
+  fireInterval: 0.9
+  reloadSeconds: 2.4
+  spreadHip: 4.2
+  spreadAds: 4.2
+  spreadMove: 1.5
+  bloomPerShot: 0
+  recoilPitch: 4.5
+  recoilYaw: 0.8
+  moveSpeedFactor: 1
+  hasScope: 0
+  sniperScope: 0
+  scopeFov: 14
+  scopeLookScale: 0.3
+  scopedDamageBonus: 1
+  soundPitch: 0.92
+  shotSoundVariant: shotgun
+  isMelee: 0

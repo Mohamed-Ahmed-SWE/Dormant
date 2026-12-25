@@ -1,0 +1,217 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &1621314841223141518
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1804703078109025515, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_Name
+      value: Player
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -9.94346
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.9799995
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.3715911
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7736108665850884707, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents:
+    - {fileID: 1113369256212864554, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5633379113638269974, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1629638177224055078}
+    - targetCorrespondingSourceObject: {fileID: 5633379113638269974, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4690034399554243564}
+    - targetCorrespondingSourceObject: {fileID: 5633379113638269974, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8806621357502337790}
+    - targetCorrespondingSourceObject: {fileID: 5633379113638269974, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5942494943028355387}
+    - targetCorrespondingSourceObject: {fileID: 5633379113638269974, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 897640071820240046}
+    - targetCorrespondingSourceObject: {fileID: 5633379113638269974, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 3837182626327948432}
+  m_SourcePrefab: {fileID: 100100000, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+--- !u!1 &6390002276381953176 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5633379113638269974, guid: 332df604d1fc7fd46ae4013ce9b4a5d6, type: 3}
+  m_PrefabInstance: {fileID: 1621314841223141518}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1629638177224055078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6390002276381953176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 58778c3855d1ace48b72f17c8bb9674e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Combat.Health
+  maxHealth: 5
+--- !u!114 &4690034399554243564
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6390002276381953176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f7d0bb85823bfdc4084d182322e52133, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.PlayerLockOn
+  acquireRange: 18
+  breakRange: 24
+  minViewDot: 0.35
+--- !u!114 &8806621357502337790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6390002276381953176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 914913e5afcc7fd4e885f2ba4d51c521, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.PlayerCombat
+  combo:
+  - damage: 10
+    duration: 0.46
+    activeStart: 0.3
+    activeEnd: 0.56
+    lunge: 3
+    stamina: 12
+  - damage: 10
+    duration: 0.46
+    activeStart: 0.3
+    activeEnd: 0.56
+    lunge: 3
+    stamina: 12
+  - damage: 20
+    duration: 0.62
+    activeStart: 0.38
+    activeEnd: 0.62
+    lunge: 4
+    stamina: 18
+  bladeRadius: 0.28
+  hitStop: 0.06
+  inputBuffer: 0.35
+  rollDuration: 0.7
+  rollStartSpeed: 9
+  rollEndSpeed: 1.5
+  rollIFrames: {x: 0.02, y: 0.42}
+  backstepDuration: 0.3
+  backstepSpeed: 8
+  rollStamina: 25
+  shiftTapTime: 0.22
+  maxStamina: 100
+  staminaRegen: 45
+  staminaRegenDelay: 0.55
+  sprintDrain: 18
+  maxEssence: 100
+  essencePerHit: 11
+--- !u!114 &5942494943028355387
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6390002276381953176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0b8aab96e42b51b42aa4e0a049834ca9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.PlayerInventory
+  hotbarCooldown: 0.35
+  starterMemories:
+  - novice_blade
+  - lantern_drowned
+  starterConsumable: healing_draught
+  starterConsumableCount: 2
+--- !u!114 &897640071820240046
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6390002276381953176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfea5df492120774782ec206ac0e13dd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.PlayerStats
+  baseMaxHealth: 5
+  baseMaxEssence: 100
+  baseMaxStamina: 100
+--- !u!114 &3837182626327948432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6390002276381953176}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 14bea907fc6c6544c8e625cb89b012bf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Player.SwordRig
+  bladeLength: 1
+  steel: {r: 0.78, g: 0.8, b: 0.85, a: 1}
+  gripColor: {r: 0.22, g: 0.14, b: 0.09, a: 1}
+  guardColor: {r: 0.35, g: 0.33, b: 0.3, a: 1}
+  idleBlade: {x: 0.2, y: -0.75, z: 0.65}
+  gripOffset: {x: 0.0153, y: 0.004, z: -0.0013}
+  bladeAxisLocal: {x: 0, y: 0, z: -1}
+  edgeAxisLocal: {x: 1, y: 0, z: 0}
+  fingerCurl: 70
+  curlAxisLocal: {x: 0, y: 0, z: 1}
+  maxTwist: 35
+  trailColor: {r: 0.85, g: 0.92, b: 1, a: 0.75}
+  sparkColor: {r: 1, g: 0.85, b: 0.5, a: 1}

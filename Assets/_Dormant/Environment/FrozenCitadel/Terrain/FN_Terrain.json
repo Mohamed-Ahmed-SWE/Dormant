@@ -1,0 +1,9 @@
+{
+  "resolution": 513,
+  "mask_resolution": 512,
+  "mask_channels": 3,
+  "half_size": 200.0,
+  "min_z": -3.112141688028643,
+  "max_z": 147.30618024651267,
+  "format": "uint16 LE row-major; row 0 = Blender y=-half, col 0 = Blender x=-half. Mask RGB: trail, camp, paving"
+}

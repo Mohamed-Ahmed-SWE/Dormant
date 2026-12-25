@@ -1,0 +1,250 @@
+{
+  "player": {
+    "radius": 0.28,
+    "height": 1.8,
+    "step": 0.25,
+    "slope_limit_deg": 45.0,
+    "walk": 2.0,
+    "sprint": 5.34,
+    "jump_m": 1.2,
+    "roll_m": 3.7,
+    "camera_distance": 7.0,
+    "abilities": "walk / sprint / roll / jump (measured from the project's player)"
+  },
+  "boss": {
+    "name": "The Mountain King",
+    "radius": 1.6,
+    "height": 6.2,
+    "lunge_m": 6.0,
+    "note": "BossEncounter spawns it at most 6 m from its anchor, 16 m trigger; size from the MountainKing prefab x3 scale"
+  },
+  "markers": [
+    {
+      "name": "MK_Spawn_Player",
+      "type": "player_spawn",
+      "position": [
+        -4.0,
+        -147.0,
+        2.1
+      ],
+      "facing_yaw": 1.1902899496825317
+    },
+    {
+      "name": "MK_Area_1_Caravan",
+      "type": "area",
+      "position": [
+        0.0,
+        -152.0,
+        2.0
+      ],
+      "title": "The Caravan",
+      "subtitle": "Foot of the Black Mountain",
+      "radius": 20.0
+    },
+    {
+      "name": "MK_Area_2_MountainRoad",
+      "type": "area",
+      "position": [
+        39.568,
+        -131.228,
+        8.0
+      ],
+      "title": "The Mountain Road",
+      "subtitle": "",
+      "radius": 12.0
+    },
+    {
+      "name": "MK_Area_3_Terrace",
+      "type": "area",
+      "position": [
+        24.0,
+        -15.0,
+        79.71
+      ],
+      "title": "The Broken Terrace",
+      "subtitle": "",
+      "radius": 14.0
+    },
+    {
+      "name": "MK_Area_4_Staircase",
+      "type": "area",
+      "position": [
+        24.0,
+        -2.5,
+        79.71
+      ],
+      "title": "The Ancient Stair",
+      "subtitle": "",
+      "radius": 6.0
+    },
+    {
+      "name": "MK_Area_5_SummitArena",
+      "type": "area",
+      "position": [
+        -35.16,
+        127.57999999999996,
+        139.91
+      ],
+      "title": "The Summit Arena",
+      "subtitle": "",
+      "radius": 26.0
+    },
+    {
+      "name": "MK_Encounter_Road_0",
+      "type": "combat_zone",
+      "position": [
+        -11.455656406134613,
+        -99.28370880759465,
+        25.498109123341635
+      ],
+      "radius": 8.5,
+      "tier": 1,
+      "role": "tutorial"
+    },
+    {
+      "name": "MK_Encounter_Road_1",
+      "type": "combat_zone",
+      "position": [
+        43.6752694204248,
+        -62.46299079687445,
+        51.816334394846066
+      ],
+      "radius": 8.5,
+      "tier": 1,
+      "role": "early_combat"
+    },
+    {
+      "name": "MK_Encounter_Terrace",
+      "type": "combat_zone",
+      "position": [
+        24.0,
+        -15.0,
+        79.71
+      ],
+      "radius": 11.0,
+      "tier": 2,
+      "role": "secondary"
+    },
+    {
+      "name": "MK_Boss_Arena",
+      "type": "boss_arena",
+      "position": [
+        -35.16,
+        127.57999999999996,
+        139.91
+      ],
+      "radius": 28.0,
+      "open_radius": 24.3
+    },
+    {
+      "name": "MK_Boss_Spawn",
+      "type": "boss_spawn",
+      "position": [
+        -35.16,
+        127.57999999999996,
+        140.23
+      ],
+      "trigger_radius": 16.0
+    },
+    {
+      "name": "MK_Arena_Entrance",
+      "type": "player_entrance",
+      "position": [
+        -17.16,
+        103.57999999999996,
+        140.01
+      ],
+      "facing_yaw": 2.214297435588181
+    },
+    {
+      "name": "MK_Encounter_Boss",
+      "type": "encounter_trigger",
+      "position": [
+        -35.16,
+        127.57999999999996,
+        139.91
+      ],
+      "radius": 16.0,
+      "note": "the BossEncounter anchor; it fires when the player is within 16 m"
+    },
+    {
+      "name": "MK_Rest_Camp",
+      "type": "rest",
+      "position": [
+        0.0,
+        -152.0,
+        2.0
+      ],
+      "fire": true,
+      "title": "Caravan",
+      "respawn": true
+    },
+    {
+      "name": "MK_Rest_Terrace",
+      "type": "rest",
+      "position": [
+        30.717514038085938,
+        -21.717514038085938,
+        79.80999755859375
+      ],
+      "fire": true,
+      "title": "Broken Terrace",
+      "respawn": true
+    },
+    {
+      "name": "MK_Checkpoint_ArenaApproach",
+      "type": "checkpoint",
+      "position": [
+        -8.07,
+        91.45999999999997,
+        131.41
+      ],
+      "respawn": true
+    },
+    {
+      "name": "MK_Collectible_Road_0",
+      "type": "collectible",
+      "position": [
+        -6.455656406134613,
+        -97.28370880759465,
+        25.498109123341635
+      ]
+    },
+    {
+      "name": "MK_Collectible_Road_1",
+      "type": "collectible",
+      "position": [
+        48.6752694204248,
+        -60.46299079687445,
+        51.816334394846066
+      ]
+    },
+    {
+      "name": "MK_Collectible_Terrace_0",
+      "type": "collectible",
+      "position": [
+        29.835264903375908,
+        -5.912113364074717,
+        79.80999999999999
+      ]
+    },
+    {
+      "name": "MK_Collectible_Terrace_1",
+      "type": "collectible",
+      "position": [
+        16.94064889467299,
+        -23.173466949325626,
+        79.80999999999999
+      ]
+    },
+    {
+      "name": "MK_KillPlane",
+      "type": "kill_plane",
+      "position": [
+        0.0,
+        0.0,
+        -20.0
+      ]
+    }
+  ]
+}

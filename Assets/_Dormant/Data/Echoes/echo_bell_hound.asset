@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55d44752ac593e34e8fea09c9f6f5704, type: 3}
+  m_Name: echo_bell_hound
+  m_EditorClassIdentifier: Assembly-CSharp::Dormant.Items.EchoDefinition
+  id: echo_bell_hound
+  displayName: Bell Hound
+  rank: 0
+  creatureClass: Beast
+  description: A hound that hunted by the sound of the chapel bells. It still flinches when they ring.
