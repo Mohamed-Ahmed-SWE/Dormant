@@ -101,3 +101,9 @@ See [CREDITS.md](CREDITS.md) for the assets used.
 - **marwanhassan6** ([marwanhassan6](https://github.com/marwanhassan6)): Black Mountain and Frozen Citadel maps, Mountain King's Larva
 
 AI tools helped with parts of the code, models, voices and film.
+
+## License
+
+Copyright (c) 2026 the Dormant team. All rights reserved. You can view the code and play the game, but you may not copy, reuse or redistribute it without written permission. See [LICENSE](LICENSE).
+
+Third-party assets keep their own licenses, listed in [CREDITS.md](CREDITS.md).
