@@ -99,6 +99,8 @@ See [CREDITS.md](CREDITS.md) for the assets used.
 - **Mohamed Ahmed** ([Mohamed-Ahmed-SWE](https://github.com/Mohamed-Ahmed-SWE)): player and combat, powers, team battle and LAN, Forgotten Shore and Dark City, Mountain King, intro film, Windows build
 - **Lizard** ([Lizard-27](https://github.com/Lizard-27)): core systems, save slots, inventory and stats, First Nightmare story, Pale Warden and Fragment
 - **marwanhassan6** ([marwanhassan6](https://github.com/marwanhassan6)): Black Mountain and Frozen Citadel maps, Mountain King's Larva
+- **Fady Mahrous**: team member
+- **Abdelrahman Mahdy**: team member
 
 AI tools helped with parts of the code, models, voices and film.
 
