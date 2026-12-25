@@ -1,0 +1,20 @@
+{
+  "rules": [
+    "Every object lives in exactly one owner collection (project_spec.ownership).",
+    "Object names: <Collection prefix>_<Thing>_<NN>, e.g. TMP_Column_03, CAR_Wagon_01. Prefixes in naming_conventions.md.",
+    "Repeated meshes (rocks, column drums, slabs, chain links, bones) are linked duplicates of a prototype mesh named MSH_<Thing>.",
+    "Origins at the object's base centre (bottom), transforms applied for scale (scale == 1) except deliberate instance scaling of rocks.",
+    "Every renderable mesh uses only materials named in material_contract.json.",
+    "Collision meshes: collection 16_Collision, name COL_<Thing>, convex or box, material M_Collision, hidden in render.",
+    "Gameplay markers: empties in 17_Gameplay_Markers named MK_<type>_<name> with custom properties (fn_type, radius, size...).",
+    "Lights that represent fires: point light FX_Fire_<name> plus empty FIRE_<name> (Unity spawns its fire VFX there).",
+    "Modules must clear and rebuild only their own collections (safe reruns, no duplicates).",
+    "Missing dependency => placeholder object named PLH_<Thing> with the agreed footprint, logged to shared/task_board.json blockers."
+  ],
+  "placeholders": {
+    "gothic_statue": {"footprint": [1.2, 1.2, 3.6]},
+    "wooden_crate":  {"footprint": [0.9, 0.9, 0.9]},
+    "boulder":       {"footprint": [3, 3, 2]}
+  },
+  "external_models": "Poly Haven CC0 FBX from the Unity project (Assets/_Dormant/Environment/PolyHaven/Models): gothic_statue, boulder_01, rock_07, rock_09, wooden_crate_01, wooden_crate_02, wooden_bucket_01, stone_fire_pit"
+}

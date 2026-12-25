@@ -9,3 +9,5 @@
 *.mp4 binary
 # The Windows build is over GitHub's 100 MB limit for normal files
 *.zip filter=lfs diff=lfs merge=lfs -text
+# Blender sources: one is over the 100 MB limit
+*.blend filter=lfs diff=lfs merge=lfs -text

@@ -1,0 +1,74 @@
+{
+ "name": "Mountain King's Larva (v2)",
+ "id": "MountainKingLarva",
+ "source_model": "BlenderProject/MountainKingLarva/source/Larva_Source.glb (user-supplied sculpt, 1.5 M tris, untextured grey clay with PBR maps)",
+ "decision": "The supplied model is the visual reference (user instruction); the concept image is not used. Its own proportions are kept: scale x2.5 from the source.",
+ "units": "metres",
+ "forward": {
+  "blender": "-Y",
+  "unity": "+Z"
+ },
+ "up": {
+  "blender": "+Z",
+  "unity": "+Y"
+ },
+ "axis_map": "Unity (x, y, z) = Blender (-x, z, -y)  (FBX export: forward -Z, up Y), same as the Pale Warden",
+ "dimensions_measured": {
+  "total_length_with_tail": 2.49,
+  "head_to_hind_feet": 1.15,
+  "height_spike_tips": 1.98,
+  "head_top": 1.64,
+  "shoulder_height": 1.4,
+  "width_with_arms": 1.35,
+  "body_width": 0.98,
+  "tail_length": 1.25
+ },
+ "dimensions_vs_prompt": {
+  "total_length": "2.49 m vs 3.8-4.5 m: the supplied model has a short tail and a compact body; scaling it to 4 m would make it 3.2 m tall (boss size). Kept compact on purpose.",
+  "shoulder_height": "1.40 m (in 1.25-1.45)",
+  "max_raised": "~2.2 m when rearing for the screech",
+  "body_width": "0.98 m body, 1.35 m with arms (in 0.9-1.2 for the body)",
+  "tail": "1.25 m vs 1.6-2.0 (model)"
+ },
+ "player_reference": {
+  "model": "Nael",
+  "controller_height": 1.8,
+  "controller_radius": 0.28,
+  "walk": 2.0,
+  "sprint": 5.335,
+  "roll_m": 3.7,
+  "roll_iframes_s": [
+   0.02,
+   0.9
+  ],
+  "max_health": 5,
+  "sword_damage": 10
+ },
+ "navigation": {
+  "controller": "CharacterController (project convention, like the Pale Warden)",
+  "center_unity": [
+   0,
+   0.85,
+   0.15
+  ],
+  "radius": 0.6,
+  "height": 1.7,
+  "step_offset": 0.35,
+  "slope_limit": 45,
+  "turn_sweep_radius_with_tail": 1.75,
+  "note": "tail not in the footprint; it is a non-blocking hurt/hit volume only"
+ },
+ "rest_pose": "as sculpted: hunched, forelimbs hanging with claws 0.1-0.2 m above the ground, hind feet planted, jaw wide open",
+ "lod_targets_tris": {
+  "LOD0": 40000,
+  "LOD1": 18000,
+  "LOD2": 7000,
+  "LOD3": 2500
+ },
+ "performance": {
+  "project_target": "60 fps at 1080p (16.7 ms)",
+  "bones_exported": 47,
+  "max_influences": 4,
+  "materials": "2-3 slots (skin, chitin, mouth/eyes)"
+ }
+}

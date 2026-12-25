@@ -1,0 +1,21 @@
+{
+ "root": "BlenderProject/MountainKingLarva",
+ "files": {
+  "source/Larva_Source.glb": "user-supplied sculpt (unchanged copy)",
+  "Larva_HighPoly.blend": "welded + painted high-poly (750k verts, colour attributes LarvaCol / LarvaSmooth)",
+  "Larva_Rig.blend": "LOD0-3 skinned, Larva_Rig (deform + CTRL_ controls), proxies, player for scale, review lights",
+  "scripts/larva_skeleton.py": "skeleton, skinning, test poses",
+  "scripts/larva_review.py": "proxy volumes, context, review renders",
+  "shared/*.json": "contracts",
+  "review/": "Phase 1 renders",
+  "scripts/larva_materials.py": "procedural paint + bakes",
+  "Unity: Assets/_Dormant/Models/MountainKingLarva/MountainKingLarva.fbx": "Generic rig + LOD0-3",
+  "Unity: Assets/_Dormant/Models/MountainKingLarva/Textures": "Larva_BaseColor, Larva_Normal, Larva_Mask (R metal, G AO, A smoothness), source AO + smoothness",
+  "Unity: Assets/_Dormant/Models/MountainKingLarva/M_Larva.mat": "URP Lit",
+  "Unity: Assets/_Dormant/Editor/LarvaSetup.cs": "import settings, material, LODs, dev scene, review shots",
+  "Unity: Assets/_Dormant/Scenes/Dev/LarvaDev.unity": "isolated test scene"
+ },
+ "unused": [
+  "Assets/_Dormant/Models/MountainKingLarva/MountainKingLarva_Normal.png (Phase 1 placeholder; safe to delete)"
+ ]
+}

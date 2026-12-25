@@ -1,0 +1,152 @@
+{
+  "project": "Black Mountain boss level (Shadow Slave inspired) v3",
+  "reference": "Original concept + in-game screenshots; prompt 'SHADOW SLAVE - BLACK MOUNTAIN BOSS LEVEL'",
+  "units": "metres",
+  "up": "Z",
+  "map": "400 x 400 m",
+  "elevation": "0-176 m (arena floor 140 m, spires to ~176 m)",
+  "trail_width": 5.0,
+  "outliner": [
+    "00_Environment/Terrain",
+    "00_Environment/Rocks_Cliffs",
+    "00_Environment/Caves",
+    "00_Environment/Ice",
+    "01_Architecture/Modular_Ruins",
+    "01_Architecture/Pillars",
+    "01_Architecture/Stairs",
+    "01_Architecture/Walls_Balustrades",
+    "01_Architecture/Platforms",
+    "01_Architecture/Bridges",
+    "02_Props/Caravan",
+    "02_Props/Campsite",
+    "02_Props/Cages_Chains",
+    "02_Props/Debris",
+    "02_Props/Supplies",
+    "02_Props/Banners",
+    "02_Props/Fences_Torches",
+    "03_Vegetation/Pine_Trees",
+    "03_Vegetation/Bushes",
+    "03_Vegetation/Dead_Trees",
+    "04_Lighting/Moon",
+    "04_Lighting/Torches_Fires",
+    "04_Lighting/Area_Lights",
+    "04_Lighting/Volumetrics_Fog",
+    "05_Collision/Terrain_Coll",
+    "05_Collision/Architecture_Coll",
+    "05_Collision/Props_Coll",
+    "06_LOD/LOD0_High",
+    "06_LOD/LOD1_Medium",
+    "06_LOD/LOD2_Low",
+    "07_Export/UE_Export",
+    "07_Export/Unity_Export",
+    "07_Export/Godot_Export",
+    "07_Export/Destructible_Variants",
+    "08_Gameplay/Markers",
+    "08_Gameplay/Cameras"
+  ],
+  "ownership": {
+    "02_environment": [
+      "00_Environment/*",
+      "03_Vegetation/*"
+    ],
+    "03_props": [
+      "02_Props/*"
+    ],
+    "04_architecture": [
+      "01_Architecture/*"
+    ],
+    "05_materials": [
+      "materials"
+    ],
+    "06_lighting": [
+      "04_Lighting/*",
+      "08_Gameplay/Cameras"
+    ],
+    "07_gameplay": [
+      "05_Collision/*",
+      "08_Gameplay/Markers"
+    ],
+    "08_optimize": [
+      "06_LOD/*",
+      "07_Export/*"
+    ]
+  },
+  "budgets": {
+    "terrain_tris": 340000,
+    "architecture_tris": 450000,
+    "props_tris": 250000,
+    "rocks_tris": 5000000,
+    "scene_tris": 7000000,
+    "note": "rocks are scanned Poly Haven meshes; Unity culls them with LODGroups"
+  },
+  "contract": {
+    "world_origin": "map centre (0,0); Blender Z up; Unity (x,y,z) = Blender (x,z,y)",
+    "units": "metres",
+    "map": "400 x 400 m playable, outer ground ring to 2.2 km",
+    "tiers": {
+      "tier1_caravan": {
+        "centre": [
+          0,
+          -152
+        ],
+        "z": 2,
+        "radius": 16
+      },
+      "road": {
+        "width": 5,
+        "grade": 0.14,
+        "length_m": "~550",
+        "pullouts_radius": 8.5,
+        "pullouts_at": [
+          0.3,
+          0.64
+        ]
+      },
+      "tier2_terrace": {
+        "centre": [
+          24,
+          -15
+        ],
+        "z": "road arrival (~79.7)",
+        "radius": 13
+      },
+      "staircase": {
+        "width": 5,
+        "rise": 0.2,
+        "run": 0.3,
+        "flights": 7,
+        "landings": "straight 4.5 m + one round turn"
+      },
+      "tier3_arena": {
+        "centre": "derived from the stairs (~[-35,128])",
+        "z": "~140",
+        "radius": 28,
+        "central_platform_radius": 5,
+        "plateau_radius": 31
+      }
+    },
+    "player": {
+      "capsule_height": 1.8,
+      "radius": 0.28,
+      "step": 0.25,
+      "slope_limit": 45,
+      "walk": 2.0,
+      "sprint": 5.34,
+      "jump": 1.2,
+      "roll_m": "~3.7",
+      "camera_distance": 7
+    },
+    "boss": "Mountain King (BossEncounter, CarapaceScavenger rank Awakened scale 3); trigger 16 m from the encounter anchor",
+    "combat_rules": {
+      "arena_open_radius": 24.2,
+      "open_fraction": ">= 0.75",
+      "obstacles": "only beyond r 24.2"
+    },
+    "materials": "shared/material_contract.json",
+    "naming": "TER_ terrain, RCK_ rock instances, CLF_Proto cliff prototypes, ARC_ architecture, PRP_ props, VEG_ vegetation, FIRE_/TORCH_ light anchors, MK_ markers, WALK_/SOL_ collision boxes",
+    "performance": {
+      "scene_tris_blender": "<= 7M (LOD0 everything)",
+      "unity_target": "60 fps at 1080p on the dev PC (measured in the editor)"
+    }
+  }
+}

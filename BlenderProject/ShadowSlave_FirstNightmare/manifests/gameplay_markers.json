@@ -1,0 +1,2234 @@
+{
+  "player": {
+    "radius": 0.4,
+    "height": 1.8,
+    "max_slope_deg": 40.0,
+    "step": 0.45,
+    "jump_gap": 1.5,
+    "abilities": "none (First Nightmare)"
+  },
+  "markers": [
+    {
+      "name": "MK_Spawn_Player",
+      "type": "player_spawn",
+      "position": [
+        123.0,
+        -231.33,
+        0.44
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -4.3577
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "facing_yaw": -2.7869332963479123
+    },
+    {
+      "name": "MK_Encounter_Caravan",
+      "type": "encounter",
+      "position": [
+        -84.137,
+        -231.164,
+        19.35
+      ],
+      "rotation_euler": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 17.0,
+      "note": "night camp; Mountain King attack (ch.4)"
+    },
+    {
+      "name": "MK_Boss_MountainKing_Boundary",
+      "type": "boss_boundary",
+      "position": [
+        -84.137,
+        -231.164,
+        19.35
+      ],
+      "rotation_euler": [
+        1.5708,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "radius": 23.0,
+      "height": 18.0,
+      "boss": "Mountain King (awakened tyrant)"
+    },
+    {
+      "name": "MK_Boss_MountainKing_Landing",
+      "type": "boss_spawn",
+      "position": [
+        -81.401,
+        -223.647,
+        19.319
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "note": "lands between the caravan and the mountain wall (ch.4)"
+    },
+    {
+      "name": "MK_Event_WagonPush",
+      "type": "narrative_event",
+      "position": [
+        -89.44,
+        -245.73,
+        18.9
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "chapter": 7,
+      "note": "wagon pushed over the edge at the tyrant"
+    },
+    {
+      "name": "MK_Hazard_Cliff_000",
+      "type": "cliff_hazard",
+      "position": [
+        206.801,
+        -183.21,
+        -7.748
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.5371
+      ],
+      "scale": [
+        6.205,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.41,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_001",
+      "type": "cliff_hazard",
+      "position": [
+        197.065,
+        -190.146,
+        -5.348
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.5082
+      ],
+      "scale": [
+        6.164,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.33,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_002",
+      "type": "cliff_hazard",
+      "position": [
+        187.353,
+        -197.375,
+        -3.682
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.4953
+      ],
+      "scale": [
+        6.139,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.28,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_003",
+      "type": "cliff_hazard",
+      "position": [
+        177.591,
+        -204.719,
+        -2.594
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.4979
+      ],
+      "scale": [
+        6.113,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.23,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_004",
+      "type": "cliff_hazard",
+      "position": [
+        167.703,
+        -211.999,
+        -1.917
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.5161
+      ],
+      "scale": [
+        6.078,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.16,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_005",
+      "type": "cliff_hazard",
+      "position": [
+        157.607,
+        -219.033,
+        -1.469
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.5503
+      ],
+      "scale": [
+        6.032,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.06,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_006",
+      "type": "cliff_hazard",
+      "position": [
+        147.217,
+        -225.633,
+        -1.06
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.6012
+      ],
+      "scale": [
+        5.983,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.97,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_007",
+      "type": "cliff_hazard",
+      "position": [
+        136.448,
+        -231.608,
+        -0.496
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.6691
+      ],
+      "scale": [
+        5.947,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.89,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_008",
+      "type": "cliff_hazard",
+      "position": [
+        125.254,
+        -236.785,
+        0.383
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.7478
+      ],
+      "scale": [
+        5.957,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.91,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_009",
+      "type": "cliff_hazard",
+      "position": [
+        113.835,
+        -241.194,
+        1.485
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.7981
+      ],
+      "scale": [
+        6.036,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.07,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_010",
+      "type": "cliff_hazard",
+      "position": [
+        102.119,
+        -245.091,
+        2.618
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.8425
+      ],
+      "scale": [
+        6.101,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.2,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_011",
+      "type": "cliff_hazard",
+      "position": [
+        90.133,
+        -248.495,
+        3.736
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.8871
+      ],
+      "scale": [
+        6.146,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.29,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_012",
+      "type": "cliff_hazard",
+      "position": [
+        77.931,
+        -251.375,
+        4.838
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.9325
+      ],
+      "scale": [
+        6.171,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.34,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_013",
+      "type": "cliff_hazard",
+      "position": [
+        65.571,
+        -253.697,
+        5.925
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -2.9793
+      ],
+      "scale": [
+        6.177,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.35,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_014",
+      "type": "cliff_hazard",
+      "position": [
+        53.107,
+        -255.428,
+        7.01
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -3.0278
+      ],
+      "scale": [
+        6.167,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.33,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_015",
+      "type": "cliff_hazard",
+      "position": [
+        40.596,
+        -256.536,
+        8.113
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -3.0788
+      ],
+      "scale": [
+        6.142,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.28,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_016",
+      "type": "cliff_hazard",
+      "position": [
+        28.093,
+        -256.986,
+        9.261
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -3.1326
+      ],
+      "scale": [
+        6.105,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.21,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_017",
+      "type": "cliff_hazard",
+      "position": [
+        15.707,
+        -256.734,
+        10.494
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        3.0914
+      ],
+      "scale": [
+        5.997,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.99,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_018",
+      "type": "cliff_hazard",
+      "position": [
+        3.266,
+        -255.759,
+        11.846
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        3.0364
+      ],
+      "scale": [
+        6.231,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.46,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_019",
+      "type": "cliff_hazard",
+      "position": [
+        -9.439,
+        -254.11,
+        13.265
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.9891
+      ],
+      "scale": [
+        6.38,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.76,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_020",
+      "type": "cliff_hazard",
+      "position": [
+        -22.24,
+        -251.863,
+        14.638
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.947
+      ],
+      "scale": [
+        6.441,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.88,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_021",
+      "type": "cliff_hazard",
+      "position": [
+        -34.965,
+        -249.098,
+        15.883
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.9082
+      ],
+      "scale": [
+        6.412,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.82,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_022",
+      "type": "cliff_hazard",
+      "position": [
+        -47.442,
+        -245.888,
+        16.954
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.871
+      ],
+      "scale": [
+        6.295,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.59,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_023",
+      "type": "cliff_hazard",
+      "position": [
+        -59.495,
+        -242.307,
+        17.837
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.834
+      ],
+      "scale": [
+        6.09,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.18,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_024",
+      "type": "cliff_hazard",
+      "position": [
+        -70.951,
+        -238.427,
+        18.554
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.7952
+      ],
+      "scale": [
+        5.797,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.59,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_025",
+      "type": "cliff_hazard",
+      "position": [
+        -81.883,
+        -234.209,
+        19.174
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.7511
+      ],
+      "scale": [
+        5.675,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.35,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_026",
+      "type": "cliff_hazard",
+      "position": [
+        -93.358,
+        -229.018,
+        19.903
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.687
+      ],
+      "scale": [
+        6.564,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        13.13,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_027",
+      "type": "cliff_hazard",
+      "position": [
+        -105.03,
+        -222.764,
+        20.882
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.6106
+      ],
+      "scale": [
+        6.268,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.54,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_028",
+      "type": "cliff_hazard",
+      "position": [
+        -115.758,
+        -215.918,
+        22.099
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.5354
+      ],
+      "scale": [
+        6.077,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.15,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_029",
+      "type": "cliff_hazard",
+      "position": [
+        -125.686,
+        -208.509,
+        23.541
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.4649
+      ],
+      "scale": [
+        5.982,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.96,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_030",
+      "type": "cliff_hazard",
+      "position": [
+        -134.963,
+        -200.567,
+        25.158
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.4021
+      ],
+      "scale": [
+        5.969,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.94,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_031",
+      "type": "cliff_hazard",
+      "position": [
+        -143.744,
+        -192.123,
+        26.867
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.3496
+      ],
+      "scale": [
+        6.025,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.05,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_032",
+      "type": "cliff_hazard",
+      "position": [
+        -152.132,
+        -183.246,
+        28.561
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.3063
+      ],
+      "scale": [
+        6.052,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.1,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_033",
+      "type": "cliff_hazard",
+      "position": [
+        -160.177,
+        -173.768,
+        30.364
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.2432
+      ],
+      "scale": [
+        6.142,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.28,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_034",
+      "type": "cliff_hazard",
+      "position": [
+        -167.777,
+        -163.616,
+        32.612
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.1845
+      ],
+      "scale": [
+        6.398,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.8,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_035",
+      "type": "cliff_hazard",
+      "position": [
+        -174.958,
+        -152.872,
+        35.13
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.1357
+      ],
+      "scale": [
+        6.484,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.97,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_036",
+      "type": "cliff_hazard",
+      "position": [
+        -181.659,
+        -141.792,
+        37.509
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.0936
+      ],
+      "scale": [
+        6.436,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.87,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_037",
+      "type": "cliff_hazard",
+      "position": [
+        -187.815,
+        -130.633,
+        39.614
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.0558
+      ],
+      "scale": [
+        6.26,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.52,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_038",
+      "type": "cliff_hazard",
+      "position": [
+        -193.359,
+        -119.65,
+        41.38
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        2.0199
+      ],
+      "scale": [
+        5.958,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.92,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_039",
+      "type": "cliff_hazard",
+      "position": [
+        -198.311,
+        -108.876,
+        42.835
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.9828
+      ],
+      "scale": [
+        5.77,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.54,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_040",
+      "type": "cliff_hazard",
+      "position": [
+        -202.971,
+        -97.293,
+        44.245
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.9269
+      ],
+      "scale": [
+        6.466,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.93,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_041",
+      "type": "cliff_hazard",
+      "position": [
+        -207.051,
+        -85.06,
+        45.801
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.8566
+      ],
+      "scale": [
+        6.112,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.22,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_042",
+      "type": "cliff_hazard",
+      "position": [
+        -210.117,
+        -73.119,
+        47.504
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.7864
+      ],
+      "scale": [
+        5.924,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.85,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_043",
+      "type": "cliff_hazard",
+      "position": [
+        -212.313,
+        -61.273,
+        49.366
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.7216
+      ],
+      "scale": [
+        5.889,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.78,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_044",
+      "type": "cliff_hazard",
+      "position": [
+        -213.795,
+        -49.326,
+        51.32
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.6672
+      ],
+      "scale": [
+        5.989,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        11.98,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_045",
+      "type": "cliff_hazard",
+      "position": [
+        -214.666,
+        -37.212,
+        53.253
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.6182
+      ],
+      "scale": [
+        6.022,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.04,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_046",
+      "type": "cliff_hazard",
+      "position": [
+        -214.755,
+        -24.859,
+        55.327
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.5377
+      ],
+      "scale": [
+        6.039,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.08,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_047",
+      "type": "cliff_hazard",
+      "position": [
+        -213.968,
+        -12.533,
+        57.635
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.4769
+      ],
+      "scale": [
+        6.174,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.35,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_048",
+      "type": "cliff_hazard",
+      "position": [
+        -212.584,
+        -0.196,
+        59.842
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.4417
+      ],
+      "scale": [
+        6.23,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.46,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_049",
+      "type": "cliff_hazard",
+      "position": [
+        -210.918,
+        12.082,
+        61.529
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.4301
+      ],
+      "scale": [
+        6.211,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.42,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_050",
+      "type": "cliff_hazard",
+      "position": [
+        -209.27,
+        24.223,
+        62.3
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.4417
+      ],
+      "scale": [
+        6.147,
+        1.5,
+        3.0
+      ],
+      "route": "ancient_road",
+      "size": [
+        12.29,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_051",
+      "type": "cliff_hazard",
+      "position": [
+        -188.532,
+        -108.136,
+        44.289
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.6992
+      ],
+      "scale": [
+        7.527,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        15.05,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_052",
+      "type": "cliff_hazard",
+      "position": [
+        -190.6,
+        -93.714,
+        50.338
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.7258
+      ],
+      "scale": [
+        8.361,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        16.72,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_053",
+      "type": "cliff_hazard",
+      "position": [
+        -192.758,
+        -78.933,
+        56.45
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.705
+      ],
+      "scale": [
+        7.693,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        15.39,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_054",
+      "type": "cliff_hazard",
+      "position": [
+        -193.913,
+        -66.291,
+        61.497
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.6031
+      ],
+      "scale": [
+        5.558,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        11.12,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_055",
+      "type": "cliff_hazard",
+      "position": [
+        -191.662,
+        -56.438,
+        64.725
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.8873
+      ],
+      "scale": [
+        2.491,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        4.98,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_056",
+      "type": "cliff_hazard",
+      "position": [
+        -185.681,
+        -65.225,
+        68.446
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.8111
+      ],
+      "scale": [
+        6.829,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        13.66,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_057",
+      "type": "cliff_hazard",
+      "position": [
+        -176.207,
+        -76.706,
+        74.817
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.9284
+      ],
+      "scale": [
+        9.872,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        19.74,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_058",
+      "type": "cliff_hazard",
+      "position": [
+        -166.033,
+        -89.017,
+        81.201
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.8114
+      ],
+      "scale": [
+        6.865,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        13.73,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_059",
+      "type": "cliff_hazard",
+      "position": [
+        -160.866,
+        -86.033,
+        85.063
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.9984
+      ],
+      "scale": [
+        2.732,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        5.46,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_060",
+      "type": "cliff_hazard",
+      "position": [
+        -160.824,
+        -80.419,
+        88.951
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.6608
+      ],
+      "scale": [
+        6.959,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        13.92,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_061",
+      "type": "cliff_hazard",
+      "position": [
+        -162.669,
+        -66.145,
+        95.01
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.7291
+      ],
+      "scale": [
+        8.949,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        17.9,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_062",
+      "type": "cliff_hazard",
+      "position": [
+        -165.05,
+        -50.51,
+        101.494
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.714
+      ],
+      "scale": [
+        8.082,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        16.16,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_063",
+      "type": "cliff_hazard",
+      "position": [
+        -166.026,
+        -38.24,
+        106.27
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.5379
+      ],
+      "scale": [
+        4.424,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        8.85,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_064",
+      "type": "cliff_hazard",
+      "position": [
+        -160.656,
+        -40.528,
+        109.931
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.6515
+      ],
+      "scale": [
+        4.781,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        9.56,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_065",
+      "type": "cliff_hazard",
+      "position": [
+        -153.068,
+        -49.425,
+        115.537
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.9597
+      ],
+      "scale": [
+        9.572,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        19.14,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_066",
+      "type": "cliff_hazard",
+      "position": [
+        -143.769,
+        -60.812,
+        121.326
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.7605
+      ],
+      "scale": [
+        5.457,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        10.91,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_067",
+      "type": "cliff_hazard",
+      "position": [
+        -140.975,
+        -56.433,
+        125.173
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.4416
+      ],
+      "scale": [
+        4.376,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        8.75,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_068",
+      "type": "cliff_hazard",
+      "position": [
+        -141.287,
+        -46.052,
+        129.963
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.6805
+      ],
+      "scale": [
+        8.111,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        16.22,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_069",
+      "type": "cliff_hazard",
+      "position": [
+        -142.732,
+        -31.037,
+        136.125
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.6529
+      ],
+      "scale": [
+        8.07,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        16.14,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_070",
+      "type": "cliff_hazard",
+      "position": [
+        -141.958,
+        -16.099,
+        141.827
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.3635
+      ],
+      "scale": [
+        6.866,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        13.73,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_071",
+      "type": "cliff_hazard",
+      "position": [
+        -137.385,
+        -3.58,
+        146.839
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        1.0652
+      ],
+      "scale": [
+        6.255,
+        1.5,
+        3.0
+      ],
+      "route": "frozen_ascent",
+      "size": [
+        12.51,
+        3.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Hazard_Cliff_Platform",
+      "type": "cliff_hazard",
+      "position": [
+        -90.464,
+        -248.549,
+        19.35
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.3491
+      ],
+      "scale": [
+        14.0,
+        1.5,
+        3.0
+      ],
+      "route": "platform"
+    },
+    {
+      "name": "MK_Event_Rockfall",
+      "type": "narrative_event",
+      "position": [
+        -207.25,
+        -54.63,
+        38.08
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "note": "collapsed road (gameplay adaptation); forces the climb",
+      "blocking": true
+    },
+    {
+      "name": "MK_Blocker_CollapsedRoad",
+      "type": "blocker",
+      "position": [
+        -207.25,
+        -54.63,
+        41.08
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        8.0,
+        7.0,
+        5.0
+      ],
+      "size": [
+        16.0,
+        14.0,
+        10.0
+      ]
+    },
+    {
+      "name": "MK_Event_IcyFall",
+      "type": "narrative_event",
+      "position": [
+        -151.131,
+        -44.232,
+        114.243
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "chapter": 10,
+      "note": "iced rock; a companion falls"
+    },
+    {
+      "name": "MK_Rest_Camp",
+      "type": "rest",
+      "position": [
+        -84.14,
+        -231.16,
+        19.43
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fire": true,
+      "state": "pre_attack"
+    },
+    {
+      "name": "MK_Rest_Alcove",
+      "type": "rest",
+      "position": [
+        -149.82,
+        -86.5,
+        86.5
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fire": true,
+      "chapter": 10,
+      "hidden": true
+    },
+    {
+      "name": "MK_Rest_HiddenCave",
+      "type": "rest",
+      "position": [
+        -88.94,
+        27.19,
+        154.35
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fire": false,
+      "chapter": 12,
+      "hidden": true
+    },
+    {
+      "name": "MK_Checkpoint_natural_ascent",
+      "type": "checkpoint",
+      "position": [
+        -183.18,
+        -114.46,
+        41.42
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "MK_Checkpoint_pilgrim_path",
+      "type": "checkpoint",
+      "position": [
+        -127.92,
+        4.47,
+        151.63
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "MK_Checkpoint_intermediate_terrace",
+      "type": "checkpoint",
+      "position": [
+        -104.04,
+        93.68,
+        153.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "MK_Checkpoint_staircase_top",
+      "type": "checkpoint",
+      "position": [
+        -54.99,
+        49.52,
+        185.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "name": "MK_Event_GuardianThreshold",
+      "type": "trigger",
+      "position": [
+        -19.322,
+        17.398,
+        186.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        -0.733
+      ],
+      "scale": [
+        5.0,
+        21.0,
+        3.0
+      ],
+      "note": "invisible guardians test the mark of divinity (ch.13)",
+      "size": [
+        10.0,
+        42.0,
+        6.0
+      ]
+    },
+    {
+      "name": "MK_Event_TempleHall",
+      "type": "narrative_event",
+      "position": [
+        5.202,
+        -4.684,
+        187.4
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "chapter": 14,
+      "note": "final confrontation in the hall"
+    },
+    {
+      "name": "MK_Event_Altar",
+      "type": "narrative_event",
+      "position": [
+        22.67,
+        -20.41,
+        187.4
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "chapter": 14,
+      "note": "blood on the altar ends the Nightmare"
+    },
+    {
+      "name": "MK_KillPlane",
+      "type": "kill_plane",
+      "position": [
+        0.0,
+        0.0,
+        -95.0
+      ],
+      "rotation_euler": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "scale": [
+        450.0,
+        450.0,
+        0.5
+      ],
+      "size": [
+        900.0,
+        900.0,
+        1.0
+      ]
+    }
+  ]
+}

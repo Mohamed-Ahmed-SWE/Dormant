@@ -1,0 +1,20 @@
+{
+ "phase": "4 - playable prototype tested on Black Mountain (waiting for gameplay review)",
+ "agents": {
+  "01_model": "done: source welded (6,660 seam-split shells -> one surface), LOD0 40k, LOD1 18k, LOD2 7k, LOD3 2.5k (all skinned)",
+  "02_armor_tail": "done for this pass: plates, spikes, tail and tendrils are part of the sculpt; painted as chitin with tissue in the gaps. Separate modular/damage-state armour not built",
+  "03_materials": "done: procedural paint on the 750k sculpt -> 2K base colour, normal, AO, smoothness; URP M_Larva (1 material, 1 draw per LOD)",
+  "04_rig": "done: 48 deform bones, heat-skinned (4 influences), IK + pole controls for 4 limbs, look target (controls not exported)",
+  "05_animation": "19 clips: locomotion (IK gait, no sliding), claw L/R, bite, tail L/R, leap windup/air/land, hit L/R, stagger, death; events manifest",
+  "06_ai": "MountainKingLarvaBrain: detect/alert/chase/stalk/flank, 6 data-driven attacks, leap landing validation, cliff probes, stairs, LarvaPack (1 committed, no double leaps, rotating primary)",
+  "07_hitboxes_vfx_audio": "hurtboxes with multipliers (mouth only while open), swept hitboxes, one hit per window; VFX/audio not wired yet",
+  "08_unity_qa": "prefab + controller + attacks built by Dormant > Larva > Build Prefab; Play-mode tests in docs/Larva_Phase4_Report.md"
+ },
+ "blockers": [],
+ "known_issues": [
+  "Source UVs are an automatic atlas of thousands of small islands: texel use is poor and mips can bleed at seams. A clean re-unwrap is optional.",
+  "Finger2_1 and Finger3_2 bones got no weights from heat skinning (claws follow Hand / the other finger bone).",
+  "Not in EnemyType: spawn from Resources until a teammate-approved enum entry exists.",
+  "Local steering only (no NavMesh)."
+ ]
+}

@@ -217,7 +217,7 @@ namespace Dormant.EditorTools
             var tex = new Texture2D(rt.width, rt.height, TextureFormat.RGB24, false);
             tex.ReadPixels(new Rect(0, 0, rt.width, rt.height), 0, 0);
             tex.Apply();
-            File.WriteAllBytes($"Temp/nael_preview_{name}.png", tex.EncodeToPNG());
+            File.WriteAllBytes($"C:/Users/Mohamed/AppData/Local/Temp/claude/s/705305046896/scratchpad/nael_preview_{name}.png", tex.EncodeToPNG());
         }
 
         /// <summary>Renders the player prefab playing a few of its clips, to check the retargeting by eye.</summary>
@@ -264,7 +264,7 @@ namespace Dormant.EditorTools
                 var tex = new Texture2D(rt.width, rt.height, TextureFormat.RGB24, false);
                 tex.ReadPixels(new Rect(0, 0, rt.width, rt.height), 0, 0);
                 tex.Apply();
-                File.WriteAllBytes($"Temp/nael_preview_{i++}.png", tex.EncodeToPNG());
+                File.WriteAllBytes($"C:/Users/Mohamed/AppData/Local/Temp/claude/s/705305046896/scratchpad/nael_preview_{i++}.png", tex.EncodeToPNG());
                 if (clip.name == "Idle")
                 {
                     var front = cam.transform.position;

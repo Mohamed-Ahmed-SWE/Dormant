@@ -1,0 +1,68 @@
+{
+  "states": {
+    "pre": "03_Caravan_Pre_Attack",
+    "post": "04_Caravan_Post_Attack",
+    "switch": "03_caravan.set_state('pre'|'post')"
+  },
+  "prototypes": [
+    "MSH_AFT_Lip",
+    "MSH_AFT_Rock0",
+    "MSH_AFT_Rock0_LOD1",
+    "MSH_AFT_Rock1",
+    "MSH_AFT_Rock1_LOD1",
+    "MSH_AFT_Rock2",
+    "MSH_AFT_Rock2_LOD1",
+    "MSH_AFT_Rock3",
+    "MSH_AFT_Rock3_LOD1",
+    "MSH_AFT_Rock4",
+    "MSH_AFT_Rock4_LOD1",
+    "MSH_AFT_Skid",
+    "MSH_AFT_Stain0",
+    "MSH_AFT_Stain1",
+    "MSH_AFT_Stain2",
+    "MSH_AFT_Stain3",
+    "MSH_AFT_Stain4",
+    "MSH_CAR_Barrel",
+    "MSH_CAR_Bedroll",
+    "MSH_CAR_Blanket",
+    "MSH_CAR_Collar",
+    "MSH_CAR_Crater",
+    "MSH_CAR_Embers",
+    "MSH_CAR_EmbersSmall",
+    "MSH_CAR_Helmet",
+    "MSH_CAR_IceShard",
+    "MSH_CAR_Link",
+    "MSH_CAR_Log",
+    "MSH_CAR_Plank",
+    "MSH_CAR_Sack",
+    "MSH_CAR_Shackle",
+    "MSH_CAR_Shield",
+    "MSH_CAR_ShieldDented",
+    "MSH_CAR_Spear",
+    "MSH_CAR_SpearHead",
+    "MSH_CAR_SpearShaft",
+    "MSH_CAR_Stave",
+    "MSH_CAR_TornCloak",
+    "MSH_CAR_Wagon",
+    "MSH_CAR_Wagon_LOD1",
+    "MSH_CAR_WaterSkin",
+    "MSH_CAR_Wheel",
+    "MSH_CAR_Wheel_LOD1",
+    "MSH_PRP_SeatStone"
+  ],
+  "objects": {
+    "03_Caravan_Pre_Attack": 356,
+    "04_Caravan_Post_Attack": 389,
+    "13_Environmental_Props": 11
+  },
+  "triangles": {
+    "03_Caravan_Pre_Attack": 61573,
+    "04_Caravan_Post_Attack": 34785,
+    "13_Environmental_Props": 4295
+  },
+  "lore_notes": [
+    "one wagon (text supports at least one)",
+    "oxen implied by the yoke/draw pole only",
+    "no bodies; aftermath implied"
+  ]
+}

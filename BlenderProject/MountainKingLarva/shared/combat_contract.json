@@ -1,0 +1,114 @@
+{
+ "interfaces": {
+  "damage_to_player": "Health.TakeDamage(int, GameObject source) on the player's Health; respects Health.IsInvulnerable (roll i-frames 0.02-0.9 s)",
+  "damage_from_player": "PlayerCombat overlaps colliders and calls Health.TakeDamage on GetComponentInParent<Health>; hurtbox multipliers apply through Health.DamageFilter",
+  "lock_on": "LockOnTarget component, aim point on the chest",
+  "enemy_base": "EnemyBrain with ExternalControl = true (health, rank, souls, slow, despawn) + LarvaBrain (own movement and attacks), same pattern as PaleWardenBrain"
+ },
+ "stats": {
+  "max_health": 60,
+  "stagger_resist": 0.35,
+  "detect_m": 18,
+  "lose_m": 26
+ },
+ "movement_mps": {
+  "stalk": 1.0,
+  "walk": 1.5,
+  "chase": 6.5,
+  "sprint": 9.0,
+  "turn_deg_s": 300,
+  "note": "chase 6.5 > player sprint 5.3: the larva catches a fleeing player; tuned in Phase 4 playtest"
+ },
+ "attacks": {
+  "ClawSwipe": {
+   "telegraph_s": 0.35,
+   "active_s": 0.15,
+   "recovery_s": 0.55,
+   "range_m": [
+    0,
+    2.2
+   ],
+   "angle_deg": 40,
+   "damage": 1,
+   "alternates_LR": true
+  },
+  "DoubleSlash": {
+   "telegraph_s": 0.35,
+   "active_s": [
+    0.15,
+    0.15
+   ],
+   "gap_s": 0.35,
+   "recovery_s": 0.7,
+   "range_m": [
+    0,
+    2.4
+   ],
+   "damage": 1
+  },
+  "PredatoryLeap": {
+   "telegraph_s": 0.7,
+   "air_s": 0.45,
+   "recovery_s": 0.6,
+   "miss_recovery_s": 1.2,
+   "range_m": [
+    4,
+    7
+   ],
+   "damage": 2,
+   "rules": "target point fixed at launch; landing validated (ground, no cliff, no wall, NavMesh-free raycast check); no air tracking"
+  },
+  "CrushingBite": {
+   "telegraph_s": 0.6,
+   "active_s": 0.12,
+   "recovery_s": 0.7,
+   "range_m": [
+    0,
+    1.9
+   ],
+   "damage": 2,
+   "mouth_weak_during_telegraph": true
+  },
+  "TailSweep": {
+   "telegraph_s": 0.4,
+   "active_s": 0.2,
+   "recovery_s": 0.6,
+   "rear_arc_deg": 120,
+   "range_m": [
+    0,
+    2.6
+   ],
+   "damage": 1
+  },
+  "FrenziedAssault": {
+   "hits": 3,
+   "recovery_s": 1.4,
+   "cooldown_s": 12,
+   "damage_each": 1,
+   "max_turn_deg_between": 25
+  }
+ },
+ "group": {
+  "max_committed_attackers": 1,
+  "max_simultaneous_leaps": 1,
+  "min_gap_between_attacks_s": 0.6,
+  "others": "flank / reposition at 4-7 m"
+ },
+ "hurtbox_multipliers": {
+  "Head": 1.4,
+  "Mouth (open)": 1.75,
+  "Underside": 1.3,
+  "Torso": 1.0,
+  "Forelimbs": 0.9,
+  "Spine armour": 0.6,
+  "Tail": 0.5
+ },
+ "hitboxes": [
+  "ClawL",
+  "ClawR",
+  "Jaw",
+  "Tail",
+  "Leap"
+ ],
+ "hit_rules": "one hit per target per attack window; swept capsule between frames for claws and tail"
+}

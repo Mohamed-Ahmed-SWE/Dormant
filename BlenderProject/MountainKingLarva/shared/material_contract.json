@@ -1,0 +1,16 @@
+{
+ "slots": {
+  "M_Larva_Body": "corrupted pale skin + dark red tissue + tendons (masked)",
+  "M_Larva_Chitin": "black chitin plates, spikes, claws, teeth (masked)",
+  "M_Larva_Eyes": "pale eyes, faint emission (optional, may fold into body)"
+ },
+ "source_textures": "the supplied model has a uniform grey base colour (mean 0.63), a normal map and roughness/metal maps: colour and masks must be authored (Phase 2)",
+ "unity": "URP Lit; base map 2K, normal 2K, mask map (R metal, G AO, B detail mask, A smoothness)",
+ "palette": {
+  "skin": "#8E8C93 grey with purple undertone",
+  "tissue": "#4A1012",
+  "chitin": "#151417",
+  "teeth": "#BDB3A0",
+  "eyes": "#E8E6DF"
+ }
+}

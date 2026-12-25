@@ -118,7 +118,7 @@ namespace Dormant.EditorTools
 
         public static void Preview()
         {
-            const string outDir = "Temp/";
+            const string outDir = "C:/Users/Mohamed/AppData/Local/Temp/claude/s/705305046896/scratchpad/";
             var avatar = AssetDatabase.LoadAllAssetsAtPath(Fbx).OfType<Avatar>().FirstOrDefault();
             var log = $"avatar valid={avatar != null && avatar.isValid} human={avatar != null && avatar.isHuman}\n";
             UnityEditor.SceneManagement.EditorSceneManager.NewScene(UnityEditor.SceneManagement.NewSceneSetup.EmptyScene);

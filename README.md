@@ -84,13 +84,19 @@ Assets/_Dormant/Scripts/     Game code: player, combat, enemies, story, UI, audi
 Assets/_Dormant/Editor/      Tools that build the levels and check the game
 Assets/_Dormant/Scenes/      Title, story levels and team maps
 Assets/_Dormant/Resources/   Creatures, voices, music and the film
+BlenderSource/, BlenderProject/   Blender files and scripts for the models, maps and film
 Game/                        The Windows build
-docs/                        Screenshots and video
+docs/                        Screenshots, video and design notes
 ```
 
-## About the source
+## Open the project in Unity
 
-The player animations and one character come from Adobe Mixamo, and some starter files come from Unity. Their raw files are not included here, because their licenses do not clearly allow it. So the code can be read, but the project will not run fully in the Unity editor from this repository. Use the Windows build to play.
+1. Install [Git LFS](https://git-lfs.com), or use GitHub Desktop, which includes it.
+2. Clone this repository. **Download ZIP** may leave out the large files.
+3. In Unity Hub, press **Add** and choose the cloned folder. Use Unity **6000.6.12f1**.
+4. Open `Assets/_Dormant/Scenes/Title.unity` and press **Play**.
+
+The first time takes a while, because Unity has to import all the files.
 
 See [CREDITS.md](CREDITS.md) for the assets used.
 

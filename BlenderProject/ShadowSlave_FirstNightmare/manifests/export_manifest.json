@@ -1,0 +1,341 @@
+{
+  "instancing": {
+    "prototypes_shared": 91,
+    "instances": 2691,
+    "top": {
+      "MSH_CAR_Link": 555,
+      "MSH_ROAD_Slab1": 302,
+      "MSH_ROAD_Slab2": 273,
+      "MSH_ROAD_Slab3": 273,
+      "MSH_ROAD_Slab0": 260,
+      "MSH_TMP_Bone_long": 156,
+      "MSH_TMP_Bone_rib": 83,
+      "MSH_ROAD_SnowDrift": 47,
+      "MSH_CRT_Baluster": 44,
+      "MSH_INT_ColDrum": 40,
+      "MSH_TMP_Bone_skull": 39,
+      "MSH_TMP_Drum": 37,
+      "MSH_CRT_Rail": 31,
+      "MSH_TMP_RoofSlab": 30,
+      "MSH_CAR_Shackle": 25,
+      "MSH_TRC_Parapet": 25,
+      "MSH_CAR_Collar": 15,
+      "MSH_TMP_Capital": 15,
+      "MSH_CRT_Fragment": 14,
+      "MSH_INT_Rubble": 14,
+      "MSH_INT_SnowDrift": 14,
+      "MSH_ASC_Rock0": 13,
+      "MSH_CAR_Log": 13,
+      "MSH_ASC_IcePatch": 12,
+      "MSH_CAR_IceShard": 12
+    }
+  },
+  "lods": [
+    {
+      "mesh": "MSH_AFT_Rock0",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_AFT_Rock1",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_AFT_Rock2",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_AFT_Rock3",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_AFT_Rock4",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ASC_Rock0",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ASC_Rock1",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ASC_Rock2",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ASC_Rock3",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ASC_Rock4",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ASC_Rock5",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_CAR_Wagon",
+      "tris_lod0": 390,
+      "tris_lod1": 165
+    },
+    {
+      "mesh": "MSH_CAR_Wheel",
+      "tris_lod0": 298,
+      "tris_lod1": 149
+    },
+    {
+      "mesh": "MSH_DIS_Peak0",
+      "tris_lod0": 792,
+      "tris_lod1": 452
+    },
+    {
+      "mesh": "MSH_DIS_Peak1",
+      "tris_lod0": 792,
+      "tris_lod1": 455
+    },
+    {
+      "mesh": "MSH_DIS_Peak2",
+      "tris_lod0": 792,
+      "tris_lod1": 465
+    },
+    {
+      "mesh": "MSH_DIS_Peak3",
+      "tris_lod0": 792,
+      "tris_lod1": 454
+    },
+    {
+      "mesh": "MSH_DIS_Peak4",
+      "tris_lod0": 792,
+      "tris_lod1": 458
+    },
+    {
+      "mesh": "MSH_DIS_Peak5",
+      "tris_lod0": 792,
+      "tris_lod1": 460
+    },
+    {
+      "mesh": "MSH_DIS_Peak6",
+      "tris_lod0": 792,
+      "tris_lod1": 457
+    },
+    {
+      "mesh": "MSH_DST_Rock0",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_DST_Rock1",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_DST_Rock2",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_DST_Rock3",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_DST_Rock4",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_DST_Rock5",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_EXT_gothic_statue",
+      "tris_lod0": 14890,
+      "tris_lod1": 7706
+    },
+    {
+      "mesh": "MSH_INT_ColDrum",
+      "tris_lod0": 34,
+      "tris_lod1": 21
+    },
+    {
+      "mesh": "MSH_INT_Pier",
+      "tris_lod0": 208,
+      "tris_lod1": 74
+    },
+    {
+      "mesh": "MSH_PIL_Rock0",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_PIL_Rock1",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_PIL_Rock2",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ROAD_Rock0",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ROAD_Rock1",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ROAD_Rock2",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ROAD_Rock3",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ROAD_Rock4",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_ROAD_Rock5",
+      "tris_lod0": 80,
+      "tris_lod1": 28
+    },
+    {
+      "mesh": "MSH_TMP_Drum",
+      "tris_lod0": 42,
+      "tris_lod1": 29
+    },
+    {
+      "mesh": "MSH_TMP_DrumBroken",
+      "tris_lod0": 42,
+      "tris_lod1": 27
+    }
+  ],
+  "transform_issues": [
+    "AFT_ImpactCrater: unapplied scale on unique mesh",
+    "AFT_Stain_0: unapplied scale on unique mesh",
+    "AFT_Stain_1: unapplied scale on unique mesh",
+    "AFT_Stain_2: unapplied scale on unique mesh",
+    "AFT_Stain_3: unapplied scale on unique mesh",
+    "AFT_Stain_4: unapplied scale on unique mesh",
+    "PIL_CaveScreenRock_0: unapplied scale on unique mesh",
+    "PIL_CaveScreenRock_1: unapplied scale on unique mesh",
+    "PIL_CaveScreenRock_2: unapplied scale on unique mesh",
+    "TMP_TympanumRelief: unapplied scale on unique mesh"
+  ],
+  "polycounts": {
+    "00_References": 0,
+    "01_Black_Mountain": 225838,
+    "02_Ancient_Road": 55688,
+    "03_Caravan_Pre_Attack": 61573,
+    "04_Caravan_Post_Attack": 34785,
+    "05_Destroyed_Road": 3816,
+    "06_Frozen_Ascent": 5004,
+    "07_Pilgrim_Path": 3800,
+    "08_Intermediate_Terrace": 1980,
+    "09_Ancient_Staircase": 2920,
+    "10_Summit_Courtyard": 96013,
+    "11_Nameless_Temple": 49408,
+    "12_Temple_Interior": 20100,
+    "13_Environmental_Props": 4295,
+    "14_Lighting": 0,
+    "15_Atmosphere": 138,
+    "16_Collision": 64862,
+    "17_Gameplay_Markers": 0,
+    "18_Distant_Mountains": 46200,
+    "19_Cameras": 0
+  },
+  "exports": {
+    "fbx": {
+      "FN_Road": {
+        "file": "exports/fbx/FN_Road.fbx",
+        "objects": 1303,
+        "bytes": 1103916
+      },
+      "FN_Architecture": {
+        "file": "exports/fbx/FN_Architecture.fbx",
+        "objects": 659,
+        "bytes": 1719980
+      },
+      "FN_Caravan_Pre": {
+        "file": "exports/fbx/FN_Caravan_Pre.fbx",
+        "objects": 356,
+        "bytes": 970540
+      },
+      "FN_Caravan_Post": {
+        "file": "exports/fbx/FN_Caravan_Post.fbx",
+        "objects": 389,
+        "bytes": 534940
+      },
+      "FN_Props": {
+        "file": "exports/fbx/FN_Props.fbx",
+        "objects": 11,
+        "bytes": 185852
+      },
+      "FN_Distant": {
+        "file": "exports/fbx/FN_Distant.fbx",
+        "objects": 30,
+        "bytes": 233676
+      },
+      "FN_Collision": {
+        "file": "exports/fbx/FN_Collision.fbx",
+        "objects": 14,
+        "bytes": 964156
+      },
+      "FN_Markers": {
+        "file": "exports/fbx/FN_Markers.fbx",
+        "objects": 92,
+        "bytes": 106780
+      },
+      "FN_Terrain": {
+        "file": "exports/fbx/FN_Terrain.fbx",
+        "objects": 37,
+        "bytes": 4042460
+      }
+    },
+    "glb": {
+      "file": "exports/glb/ShadowSlave_FirstNightmare.glb",
+      "objects": 2877,
+      "bytes": 80614068
+    },
+    "unity": {
+      "FN_Road": "Assets/_Dormant/Environment/FirstNightmare/Models/FN_Road.fbx",
+      "FN_Architecture": "Assets/_Dormant/Environment/FirstNightmare/Models/FN_Architecture.fbx",
+      "FN_Caravan_Pre": "Assets/_Dormant/Environment/FirstNightmare/Models/FN_Caravan_Pre.fbx",
+      "FN_Caravan_Post": "Assets/_Dormant/Environment/FirstNightmare/Models/FN_Caravan_Post.fbx",
+      "FN_Props": "Assets/_Dormant/Environment/FirstNightmare/Models/FN_Props.fbx",
+      "FN_Distant": "Assets/_Dormant/Environment/FirstNightmare/Models/FN_Distant.fbx",
+      "FN_Collision": "Assets/_Dormant/Environment/FirstNightmare/Models/FN_Collision.fbx",
+      "FN_Markers": "Assets/_Dormant/Environment/FirstNightmare/Models/FN_Markers.fbx",
+      "FN_Height.raw": "Assets/_Dormant/Environment/FirstNightmare/Terrain/FN_Height.bytes",
+      "FN_Mask.raw": "Assets/_Dormant/Environment/FirstNightmare/Terrain/FN_Mask.bytes",
+      "FN_Terrain.json": "Assets/_Dormant/Environment/FirstNightmare/Terrain/FN_Terrain.json"
+    },
+    "seconds": 10.2
+  },
+  "unity_notes": [
+    "Unity uses FN_Height/FN_Mask (.bytes) for a Unity Terrain; FN_Terrain.fbx is for other engines",
+    "Axis: FBX -Z forward / Y up; Unity maps Blender (x, y, z) to (-x, z, -y)"
+  ]
+}

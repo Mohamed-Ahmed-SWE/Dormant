@@ -1,0 +1,77 @@
+{
+  "phase": "4-final-validation",
+  "agents": {
+    "01_lore": {
+      "status": "done",
+      "deliverables": [
+        "docs/lore_reference.md",
+        "docs/art_direction.md",
+        "docs/canon_vs_adaptation.md"
+      ]
+    },
+    "02_terrain": {
+      "status": "built",
+      "height_range": [
+        -150.0,
+        203.8
+      ]
+    },
+    "03_caravan": {
+      "status": "built",
+      "objects": {
+        "03_Caravan_Pre_Attack": 356,
+        "04_Caravan_Post_Attack": 389,
+        "13_Environmental_Props": 11
+      }
+    },
+    "04_architecture": {
+      "status": "built",
+      "triangles": 170421
+    },
+    "05_materials": {
+      "status": "built",
+      "materials": 18
+    },
+    "06_lighting": {
+      "status": "built",
+      "fires": 7,
+      "cameras": 10
+    },
+    "07_gameplay": {
+      "status": "built",
+      "markers": 92,
+      "collision_boxes": 700,
+      "validation_ok": true
+    },
+    "08_qa": {
+      "status": "todo"
+    },
+    "08_optimize": {
+      "status": "built",
+      "lods": 40,
+      "exports": 9
+    }
+  },
+  "blockers": [],
+  "decisions": [
+    "Single orchestrator executes all eight agents' work sequentially in one Blender instance (user choice); module boundaries, ownership and contracts kept as specified.",
+    "Layout reference: ss-arena1 concept (user choice). Image 1 -> courtyard/temple front, image 3 -> interior, image 2 -> braziers/mood only.",
+    "Final target: Unity (replaces the Summit Arena map in WinterMountain.unity)."
+  ],
+  "last_build": {
+    "seconds": 34.4,
+    "timings": {
+      "05_materials": 0.05,
+      "02_terrain": 0.91,
+      "04_architecture": 0.34,
+      "03_caravan": 0.86,
+      "06_lighting": 0.37,
+      "07_gameplay": 0.37,
+      "08_optimize": 14.47
+    },
+    "errors": [],
+    "qa_pass": true,
+    "master": "ShadowSlave_FirstNightmare.blend",
+    "greybox": "ShadowSlave_FirstNightmare_Greybox.blend"
+  }
+}

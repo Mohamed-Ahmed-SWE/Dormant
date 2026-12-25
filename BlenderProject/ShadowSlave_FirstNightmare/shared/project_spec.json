@@ -1,0 +1,22 @@
+{
+  "project": "Shadow Slave - First Nightmare (Black Mountain)",
+  "blender_min": "4.2", "tested_with": "5.3.1",
+  "units": "METRIC, scale_length 1.0", "up": "Z", "seed": 1337,
+  "root_env": "Scripts locate the project root as the parent of scripts/",
+  "target_engine": "Unity 6 (URP) via FBX + RAW heightmap; GLB provided for generic engines",
+  "collections": ["00_References","01_Black_Mountain","02_Ancient_Road","03_Caravan_Pre_Attack","04_Caravan_Post_Attack",
+    "05_Destroyed_Road","06_Frozen_Ascent","07_Pilgrim_Path","08_Intermediate_Terrace","09_Ancient_Staircase",
+    "10_Summit_Courtyard","11_Nameless_Temple","12_Temple_Interior","13_Environmental_Props","14_Lighting",
+    "15_Atmosphere","16_Collision","17_Gameplay_Markers","18_Distant_Mountains","19_Cameras"],
+  "ownership": {
+    "02_terrain": ["01_Black_Mountain","02_Ancient_Road","05_Destroyed_Road","06_Frozen_Ascent","07_Pilgrim_Path","18_Distant_Mountains"],
+    "03_caravan": ["03_Caravan_Pre_Attack","04_Caravan_Post_Attack","13_Environmental_Props"],
+    "04_architecture": ["08_Intermediate_Terrace","09_Ancient_Staircase","10_Summit_Courtyard","11_Nameless_Temple","12_Temple_Interior"],
+    "05_materials": ["(materials only)"],
+    "06_lighting": ["14_Lighting","15_Atmosphere","19_Cameras"],
+    "07_gameplay": ["16_Collision","17_Gameplay_Markers"],
+    "08_optimize": ["(LOD objects inside owners' collections, *_LOD1)"],
+    "orchestrator": ["00_References","master scene"]
+  },
+  "budgets": {"terrain_tris": 260000, "architecture_tris": 400000, "caravan_tris": 120000, "props_tris": 150000, "distant_tris": 60000, "scene_tris": 1200000}
+}

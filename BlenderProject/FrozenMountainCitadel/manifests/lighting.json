@@ -1,0 +1,32 @@
+{
+  "moon": {
+    "direction_to_moon": [
+      -0.5513802170753479,
+      -0.4511292576789856,
+      0.7017565965652466
+    ],
+    "energy": 3.0,
+    "colour": [
+      0.78,
+      0.83,
+      0.95
+    ],
+    "phase": "full (reference)"
+  },
+  "fires": 30,
+  "fog": [
+    "ATM_ValleyMist 0.012",
+    "ATM_Haze 0.0012"
+  ],
+  "snow": "4 particle emitters, wind field ATM_Wind",
+  "cameras": [
+    "CAM_00_Overview",
+    "CAM_01_TopDown",
+    "CAM_02_CaravanCamp",
+    "CAM_03_FrozenTrail",
+    "CAM_04_Outpost",
+    "CAM_05_Staircase",
+    "CAM_06_SummitSanctuary"
+  ],
+  "visibility_note": "exposure +1.0 AgX keeps paths readable; fire lights capped at 40 m cutoff"
+}

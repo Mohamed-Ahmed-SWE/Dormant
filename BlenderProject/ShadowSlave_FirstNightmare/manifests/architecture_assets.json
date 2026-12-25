@@ -1,0 +1,21 @@
+{
+  "staircase": {
+    "steps": 178,
+    "riser": 0.18,
+    "tread": 0.292
+  },
+  "triangles": 170421,
+  "collections": {
+    "08_Intermediate_Terrace": 34,
+    "09_Ancient_Staircase": 14,
+    "10_Summit_Courtyard": 124,
+    "11_Nameless_Temple": 354,
+    "12_Temple_Interior": 133
+  },
+  "canon_flags": {
+    "statues": "visual adaptation",
+    "courtyard": "visual adaptation",
+    "dome": "visual adaptation",
+    "columns/pediment/frieze/gates/roof/altar/bones": "canonical (ch.13-14)"
+  }
+}

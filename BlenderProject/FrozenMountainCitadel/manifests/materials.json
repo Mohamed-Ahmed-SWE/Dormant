@@ -1,0 +1,252 @@
+{
+  "materials": {
+    "M_Snow": {
+      "texture_set": "snow_02",
+      "files": [
+        "textures/snow_02/snow_02_diff_2k.jpg",
+        "textures/snow_02/snow_02_nor_gl_2k.jpg",
+        "textures/snow_02/snow_02_arm_2k.jpg"
+      ],
+      "tint": [
+        0.74,
+        0.76,
+        0.8
+      ],
+      "snow": 0.0,
+      "roughness": 0.72,
+      "texel_density_px_per_m": 512.0
+    },
+    "M_FrozenRock": {
+      "texture_set": "dark_rock",
+      "files": [
+        "textures/dark_rock/dark_rock_diff_2k.jpg",
+        "textures/dark_rock/dark_rock_nor_gl_2k.jpg",
+        "textures/dark_rock/dark_rock_arm_2k.jpg"
+      ],
+      "tint": [
+        0.55,
+        0.55,
+        0.58
+      ],
+      "snow": 0.5,
+      "roughness": 0.85,
+      "texel_density_px_per_m": 245.8
+    },
+    "M_RoughStone": {
+      "texture_set": "castle_wall_slates",
+      "files": [
+        "textures/castle_wall_slates/castle_wall_slates_diff_2k.jpg",
+        "textures/castle_wall_slates/castle_wall_slates_nor_gl_2k.jpg",
+        "textures/castle_wall_slates/castle_wall_slates_arm_2k.jpg"
+      ],
+      "tint": [
+        0.44,
+        0.45,
+        0.47
+      ],
+      "snow": 0.45,
+      "roughness": 0.88,
+      "texel_density_px_per_m": 716.8
+    },
+    "M_CarvedStone": {
+      "texture_set": "rock_face_03",
+      "files": [
+        "textures/rock_face_03/rock_face_03_diff_2k.jpg",
+        "textures/rock_face_03/rock_face_03_nor_gl_2k.jpg",
+        "textures/rock_face_03/rock_face_03_arm_2k.jpg"
+      ],
+      "tint": [
+        0.36,
+        0.37,
+        0.4
+      ],
+      "snow": 0.3,
+      "roughness": 0.8,
+      "texel_density_px_per_m": 819.2
+    },
+    "M_Paving": {
+      "texture_set": "cobblestone_large_01",
+      "files": [
+        "textures/cobblestone_large_01/cobblestone_large_01_diff_2k.jpg",
+        "textures/cobblestone_large_01/cobblestone_large_01_nor_gl_2k.jpg",
+        "textures/cobblestone_large_01/cobblestone_large_01_arm_2k.jpg"
+      ],
+      "tint": [
+        0.44,
+        0.45,
+        0.47
+      ],
+      "snow": 0.25,
+      "roughness": 0.85,
+      "texel_density_px_per_m": 614.4
+    },
+    "M_AgedWood": {
+      "texture_set": "weathered_planks",
+      "files": [
+        "textures/weathered_planks/weathered_planks_diff_2k.jpg",
+        "textures/weathered_planks/weathered_planks_nor_gl_2k.jpg",
+        "textures/weathered_planks/weathered_planks_arm_2k.jpg"
+      ],
+      "tint": [
+        0.62,
+        0.52,
+        0.42
+      ],
+      "snow": 0.35,
+      "roughness": 0.85,
+      "texel_density_px_per_m": 1433.6
+    },
+    "M_RustyIron": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.24,
+        0.14,
+        0.09
+      ],
+      "snow": 0,
+      "roughness": 0.55,
+      "texel_density_px_per_m": null
+    },
+    "M_TornFabric": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.36,
+        0.05,
+        0.05
+      ],
+      "snow": 0.15,
+      "roughness": 0.9,
+      "texel_density_px_per_m": null
+    },
+    "M_Canvas": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.56,
+        0.5,
+        0.4
+      ],
+      "snow": 0.45,
+      "roughness": 0.95,
+      "texel_density_px_per_m": null
+    },
+    "M_Rope": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.42,
+        0.34,
+        0.24
+      ],
+      "snow": 0,
+      "roughness": 0.95,
+      "texel_density_px_per_m": null
+    },
+    "M_Ice": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.62,
+        0.78,
+        0.92
+      ],
+      "snow": 0,
+      "roughness": 0.06,
+      "texel_density_px_per_m": null
+    },
+    "M_Ember": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.05,
+        0.03,
+        0.02
+      ],
+      "snow": 0,
+      "roughness": null,
+      "texel_density_px_per_m": null
+    },
+    "M_Stain": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.18,
+        0.03,
+        0.03
+      ],
+      "snow": 0,
+      "roughness": 0.4,
+      "texel_density_px_per_m": null
+    },
+    "M_Terrain": {
+      "texture_set": "dark_rock",
+      "files": [
+        "textures/dark_rock/dark_rock_diff_2k.jpg",
+        "textures/dark_rock/dark_rock_nor_gl_2k.jpg",
+        "textures/dark_rock/dark_rock_arm_2k.jpg"
+      ],
+      "tint": [
+        0.5,
+        0.5,
+        0.53
+      ],
+      "snow": 0.8,
+      "roughness": 0.88,
+      "texel_density_px_per_m": 245.8
+    },
+    "M_Distant": {
+      "texture_set": "dark_rock",
+      "files": [
+        "textures/dark_rock/dark_rock_diff_2k.jpg",
+        "textures/dark_rock/dark_rock_nor_gl_2k.jpg",
+        "textures/dark_rock/dark_rock_arm_2k.jpg"
+      ],
+      "tint": [
+        0.4,
+        0.4,
+        0.44
+      ],
+      "snow": 0.85,
+      "roughness": 0.9,
+      "texel_density_px_per_m": 61.4
+    },
+    "M_Collision": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        1,
+        0,
+        1
+      ],
+      "snow": 0,
+      "roughness": null,
+      "texel_density_px_per_m": null
+    },
+    "M_Greybox": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.5,
+        0.5,
+        0.5
+      ],
+      "snow": 0,
+      "roughness": null,
+      "texel_density_px_per_m": null
+    },
+    "M_PineNeedles": {
+      "texture_set": null,
+      "files": [],
+      "tint": [
+        0.06,
+        0.12,
+        0.09
+      ],
+      "snow": 0.6,
+      "roughness": 0.8,
+      "texel_density_px_per_m": null
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "moon": {
+    "direction_to_moon": [
+      -0.774864137172699,
+      -0.31789296865463257,
+      0.5463786125183105
+    ],
+    "energy": 3.0,
+    "colour": [
+      0.66,
+      0.74,
+      0.95
+    ],
+    "phase": "thin crescent (ch.10)"
+  },
+  "fires": 7,
+  "fog": [
+    "ATM_AbyssFog 0.02 (black sea of nothingness)",
+    "ATM_MountainMist 0.0022",
+    "ATM_SummitHaze 0.0009"
+  ],
+  "snow": "4 particle emitters, wind field ATM_Wind",
+  "cameras": [
+    "CAM_01_Overview",
+    "CAM_02_TopDown",
+    "CAM_03_Caravan",
+    "CAM_04_CliffRoad",
+    "CAM_05_Aftermath",
+    "CAM_06_DestroyedRoad",
+    "CAM_07_PilgrimTerrace",
+    "CAM_08_Staircase",
+    "CAM_09_CourtyardTemple",
+    "CAM_10_TempleInterior"
+  ],
+  "visibility_note": "exposure +1.0 AgX keeps paths readable; fire lights capped at 40 m cutoff"
+}

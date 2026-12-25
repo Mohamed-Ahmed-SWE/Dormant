@@ -8,7 +8,7 @@ namespace Dormant.EditorTools
     /// <summary>Dev tool: opens the Dark City and renders camera shots to the scratch folder, so the look can be checked without play mode.</summary>
     public static class DarkCityShots
     {
-        const string Out = "Temp/city_";
+        const string Out = "C:/Users/Mohamed/AppData/Local/Temp/claude/s/705305046896/scratchpad/city_";
 
         public static void BuildLinkShoot()
         {

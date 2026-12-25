@@ -1,0 +1,231 @@
+{
+  "instancing": {
+    "prototypes_shared": 44,
+    "instances": 1133,
+    "top": {
+      "MSH_ARC_Baluster": 127,
+      "MSH_ARC_Rail": 109,
+      "MSH_PRP_Link": 76,
+      "MSH_VEG_Pine0": 64,
+      "MSH_VEG_Pine1": 64,
+      "MSH_VEG_Pine2": 63,
+      "MSH_VEG_Pine3": 63,
+      "MSH_CLF_Proto2": 60,
+      "MSH_CLF_Proto6": 60,
+      "MSH_CLF_Proto7": 59,
+      "MSH_CLF_Proto0": 55,
+      "MSH_CLF_Proto4": 55,
+      "MSH_CLF_Proto5": 44,
+      "MSH_CLF_Proto3": 41,
+      "MSH_CLF_Proto1": 35,
+      "MSH_ICE_Icicle": 27,
+      "MSH_ARC_WallBlock": 20,
+      "MSH_PRP_Torch": 16,
+      "MSH_ARC_Brazier": 13,
+      "MSH_ARC_Rubble": 11,
+      "MSH_ARC_Drum": 9,
+      "MSH_ARC_ColumnBroken": 5,
+      "MSH_ARC_MonumentColumn": 5,
+      "MSH_EXT_boulder_01": 5,
+      "MSH_EXT_dead_tree_trunk": 4
+    }
+  },
+  "lods": [
+    {
+      "mesh": "MSH_ARC_ColumnBroken",
+      "level": 1,
+      "tris_lod0": 50,
+      "tris": 30
+    },
+    {
+      "mesh": "MSH_ARC_ColumnBroken",
+      "level": 2,
+      "tris_lod0": 50,
+      "tris": 14
+    },
+    {
+      "mesh": "MSH_EXT_boulder_01",
+      "level": 1,
+      "tris_lod0": 123976,
+      "tris": 43390
+    },
+    {
+      "mesh": "MSH_EXT_boulder_01",
+      "level": 2,
+      "tris_lod0": 123976,
+      "tris": 12396
+    },
+    {
+      "mesh": "MSH_VEG_Pine0",
+      "level": 1,
+      "tris_lod0": 82,
+      "tris": 56
+    },
+    {
+      "mesh": "MSH_VEG_Pine0",
+      "level": 2,
+      "tris_lod0": 82,
+      "tris": 23
+    },
+    {
+      "mesh": "MSH_VEG_Pine1",
+      "level": 1,
+      "tris_lod0": 82,
+      "tris": 56
+    },
+    {
+      "mesh": "MSH_VEG_Pine1",
+      "level": 2,
+      "tris_lod0": 82,
+      "tris": 24
+    },
+    {
+      "mesh": "MSH_VEG_Pine2",
+      "level": 1,
+      "tris_lod0": 82,
+      "tris": 57
+    },
+    {
+      "mesh": "MSH_VEG_Pine2",
+      "level": 2,
+      "tris_lod0": 82,
+      "tris": 24
+    },
+    {
+      "mesh": "MSH_VEG_Pine3",
+      "level": 1,
+      "tris_lod0": 82,
+      "tris": 57
+    },
+    {
+      "mesh": "MSH_VEG_Pine3",
+      "level": 2,
+      "tris_lod0": 82,
+      "tris": 24
+    }
+  ],
+  "transform_issues": [
+    "PRP_Stain_0: unapplied scale on unique mesh"
+  ],
+  "polycounts": {
+    "Architecture_Coll": 1932,
+    "Area_Lights": 0,
+    "Banners": 0,
+    "Bridges": 0,
+    "Bushes": 0,
+    "Cages_Chains": 6692,
+    "Cameras": 0,
+    "Campsite": 4039,
+    "Caravan": 2232,
+    "Caves": 0,
+    "Dead_Trees": 1030664,
+    "Debris": 11514,
+    "Destructible_Variants": 1280,
+    "Fences_Torches": 1088,
+    "Godot_Export": 0,
+    "Ice": 4084,
+    "LOD0_High": 125116,
+    "LOD1_Medium": 43782,
+    "LOD2_Low": 12508,
+    "Markers": 0,
+    "Modular_Ruins": 31283,
+    "Moon": 46,
+    "Pillars": 2840,
+    "Pine_Trees": 61000,
+    "Platforms": 8334,
+    "Props_Coll": 1632,
+    "Rocks_Cliffs": 682356,
+    "Stairs": 30016,
+    "Supplies": 12760,
+    "Terrain": 320000,
+    "Terrain_Coll": 80000,
+    "Torches_Fires": 0,
+    "UE_Export": 0,
+    "Unity_Export": 0,
+    "Volumetrics_Fog": 34,
+    "Walls_Balustrades": 17256
+  },
+  "exports": {
+    "fbx": {
+      "FN2_Architecture": {
+        "file": "exports/fbx/FN2_Architecture.fbx",
+        "objects": 344,
+        "bytes": 1643004
+      },
+      "FN2_Props": {
+        "file": "exports/fbx/FN2_Props.fbx",
+        "objects": 158,
+        "bytes": 752428
+      },
+      "FN2_CaveIce": {
+        "file": "exports/fbx/FN2_CaveIce.fbx",
+        "objects": 30,
+        "bytes": 121148
+      },
+      "FN2_Distant": {
+        "file": "exports/fbx/FN2_Distant.fbx",
+        "objects": 1,
+        "bytes": 1026044
+      },
+      "FN2_Markers": {
+        "file": "exports/fbx/FN2_Markers.fbx",
+        "objects": 21,
+        "bytes": 29772
+      },
+      "FN2_Collision": {
+        "file": "exports/fbx/FN2_Collision.fbx",
+        "objects": 3,
+        "bytes": 64428
+      },
+      "FN2_Terrain": {
+        "file": "exports/fbx/FN2_Terrain.fbx",
+        "objects": 64,
+        "bytes": 6398732
+      },
+      "FN2_Rocks": {
+        "file": "exports/fbx/FN2_Rocks.fbx",
+        "objects": 405,
+        "bytes": 4681100
+      },
+      "FN2_Cliffs": {
+        "file": "exports/fbx/FN2_Cliffs.fbx",
+        "objects": 16,
+        "bytes": 149964
+      },
+      "FN2_ArenaVariants": {
+        "file": "exports/fbx/FN2_ArenaVariants.fbx",
+        "objects": 16,
+        "bytes": 46988
+      },
+      "FN2_Vegetation": {
+        "file": "exports/fbx/FN2_Vegetation.fbx",
+        "objects": 258,
+        "bytes": 9897756
+      }
+    },
+    "glb": {
+      "file": "exports/glb/FrozenMountainCitadel.glb",
+      "objects": 1297,
+      "bytes": 110115816
+    },
+    "unity": {
+      "FN2_Architecture": "Models/FN2_Architecture.fbx",
+      "FN2_Props": "Models/FN2_Props.fbx",
+      "FN2_CaveIce": "Models/FN2_CaveIce.fbx",
+      "FN2_Distant": "Models/FN2_Distant.fbx",
+      "FN2_Markers": "Models/FN2_Markers.fbx",
+      "FN2_Cliffs": "Models/FN2_Cliffs.fbx",
+      "FN2_ArenaVariants": "Models/FN2_ArenaVariants.fbx"
+    },
+    "presets": {
+      "Unity_Export": "FBX -Z fwd / Y up, bake axis conversion in the importer, + RAW heightmap + JSON dressing/colliders",
+      "UE_Export": "FBX same groups, X fwd / Z up recommended at import; heightmap RAW 16-bit",
+      "Godot_Export": "GLB (exports/glb), Y up"
+    },
+    "seconds": 9.0
+  },
+  "unity_notes": [
+    "Unity builds a Terrain from FN_Height/FN_Mask (.bytes); rocks, pines and dead trees are placed from dressing.json using the project's own Poly Haven / pine assets",
+    "Axis (measured): Unity (x, y, z) = Blender (x, z, y) with bakeAxisConversion"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "version": 1,
+  "units": "metres (Blender unit = 1 m)",
+  "up_axis": "Z",
+  "origin": "Black Mountain vertical axis; z=0 is an arbitrary datum (summit plateau z=185, abyss floor z=-150)",
+  "seed": 1337,
+  "terrain": {
+    "half_size": 420.0,
+    "cell": 2.5,
+    "profile": {
+      "plateau_r": 78.0,
+      "plateau_z": 185.0,
+      "cliff_r": 92.0,
+      "bench_top_z": 162.0,
+      "bench_r": 135.0,
+      "bench_low_z": 152.0,
+      "face_slope": [
+        [
+          135,
+          1.25
+        ],
+        [
+          230,
+          0.95
+        ]
+      ],
+      "abyss_r0": 400.0,
+      "abyss_r1": 418.0,
+      "abyss_z": -150.0
+    },
+    "noise": {
+      "arete_count": 11,
+      "arete_amp": [
+        26,
+        52
+      ],
+      "arete_width": [
+        16,
+        30
+      ],
+      "face_broad_amp": 9.0,
+      "face_detail_amp": 0.9,
+      "rim_jag_amp": 5.0,
+      "plateau_rough_amp": 2.6
+    }
+  },
+  "routes_note": "Route points are polar [theta_deg (unwrapped), radius_m]; z = profile(r) - cut unless 'z' given. Width in metres.",
+  "routes": {
+    "ancient_road": {
+      "width": 9.0,
+      "cut": 2.5,
+      "rough": 0.12,
+      "points": [
+        [
+          -40,
+          272
+        ],
+        [
+          -62,
+          262
+        ],
+        [
+          -85,
+          252
+        ],
+        [
+          -110,
+          242
+        ],
+        [
+          -130,
+          232
+        ],
+        [
+          -152,
+          220
+        ],
+        [
+          -170,
+          212
+        ],
+        [
+          -190,
+          205
+        ]
+      ],
+      "collapsed_theta": [
+        -158,
+        -173
+      ]
+    },
+    "frozen_ascent": {
+      "width": 6.0,
+      "cut": 2.0,
+      "rough": 0.45,
+      "points": [
+        [
+          -148,
+          216
+        ],
+        [
+          -163,
+          197
+        ],
+        [
+          -150,
+          181
+        ],
+        [
+          -168,
+          165
+        ],
+        [
+          -156,
+          150
+        ],
+        [
+          -172,
+          140
+        ],
+        [
+          -182,
+          128
+        ]
+      ],
+      "grade": "uniform",
+      "start_on": "ancient_road"
+    },
+    "pilgrim_path": {
+      "width": 5.0,
+      "cut": 0.6,
+      "rough": 0.2,
+      "points": [
+        [
+          -182,
+          128
+        ],
+        [
+          -195,
+          124
+        ],
+        [
+          -208,
+          128
+        ],
+        [
+          -217,
+          131
+        ]
+      ]
+    }
+  },
+  "sites": {
+    "caravan_platform": {
+      "theta": -110,
+      "r": 246,
+      "radius": 17.0,
+      "z_from": "ancient_road"
+    },
+    "alcove_shelter": {
+      "theta": -150,
+      "r": 173,
+      "note": "ch.10 alcove behind narrow ledge, on frozen_ascent corner"
+    },
+    "hidden_cave": {
+      "theta": -197,
+      "r": 93,
+      "note": "ch.12 small cave in cliff base behind tall rocks, on pilgrim_path"
+    },
+    "intermediate_terrace": {
+      "theta": -222,
+      "r": 140,
+      "radius": 14.0,
+      "z": 153.0
+    },
+    "staircase": {
+      "width": 10.0,
+      "target_slope_deg": 32.0,
+      "top_r": 74.0
+    },
+    "summit_courtyard": {
+      "radius": 24.0,
+      "offset_from_stair_top": 27.0
+    },
+    "temple": {
+      "width": 34.0,
+      "length": 58.0,
+      "gap_after_courtyard": 5.0
+    }
+  },
+  "anchors": [
+    "caravan_spawn",
+    "caravan_resting_area",
+    "cliff_encounter",
+    "destroyed_road",
+    "natural_ascent",
+    "alcove_shelter",
+    "hidden_cave",
+    "pilgrim_path",
+    "intermediate_terrace",
+    "staircase_entrance",
+    "staircase_top",
+    "summit_courtyard",
+    "temple_entrance",
+    "interior_altar"
+  ],
+  "anchor_rules": {
+    "caravan_spawn": "ancient_road at theta -62",
+    "caravan_resting_area": "caravan_platform centre",
+    "cliff_encounter": "caravan_platform centre + 9 m outward (edge where the wagon goes over)",
+    "destroyed_road": "ancient_road at mid collapsed_theta",
+    "natural_ascent": "frozen_ascent first point",
+    "pilgrim_path": "pilgrim_path first point"
+  },
+  "distant_range": {
+    "count": 30,
+    "r_min": 1000,
+    "r_max": 2000,
+    "top_z_min": -80,
+    "top_z_max": 40,
+    "base_z": -330,
+    "width_factor": [
+      0.9,
+      1.4
+    ]
+  }
+}

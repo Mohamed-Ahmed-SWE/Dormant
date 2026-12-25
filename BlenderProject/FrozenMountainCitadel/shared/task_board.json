@@ -1,0 +1,65 @@
+{
+  "phase": "4-final-validation",
+  "agents": {
+    "05_materials": {
+      "status": "built",
+      "materials": 18
+    },
+    "02_environment": {
+      "status": "built",
+      "rocks": 405,
+      "vegetation": 258,
+      "trail_len": 551.842163357685
+    },
+    "04_architecture": {
+      "status": "built",
+      "triangles": 89729,
+      "walk": 18,
+      "solid": 143
+    },
+    "03_props": {
+      "status": "built",
+      "objects": 158
+    },
+    "06_lighting": {
+      "status": "built",
+      "fires": 30,
+      "cameras": 7
+    },
+    "07_gameplay": {
+      "status": "built",
+      "walk_boxes": 18,
+      "solid_boxes": 279,
+      "markers": 21,
+      "validation_ok": true
+    },
+    "08_optimize": {
+      "status": "built",
+      "lods": 12,
+      "exports": 11
+    }
+  },
+  "blockers": [],
+  "decisions": [
+    "v2 rebuild after user feedback: stairs not walkable, road too wide, wrong spawn, wrong textures, wrong structure",
+    "Reference is now Frozen_Mountain_Citadel_Level_Breakdown (supersedes v1 brief where they conflict: cages, banners, tents, pines, frozen waterfalls, rope bridge included)",
+    "Trail 4 m wide, routed with A* on the terrain at <=16% grade; spawn inside the caravan camp",
+    "Stairs: 0.17 m risers / 0.30 m treads, 5 m wide, real ramp box colliders per flight"
+  ],
+  "last_build": {
+    "seconds": 17.4,
+    "timings": {
+      "05_materials": 0.04,
+      "02_environment": 3.87,
+      "04_architecture": 0.28,
+      "03_props": 0.45,
+      "06_lighting": 0.24,
+      "07_gameplay": 0.06,
+      "08_optimize": 11.05
+    },
+    "errors": [],
+    "qa_pass": true,
+    "master": "FrozenMountainCitadel.blend",
+    "greybox": "FrozenMountainCitadel_Greybox.blend"
+  }
+}

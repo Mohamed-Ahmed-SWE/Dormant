@@ -1,0 +1,227 @@
+Shadow Slave 3D Game Design Guide — English
+Page 1
+ SHADOW SLAVE
+3D GAME DESIGN GUIDE & VISUAL ART BIBLE — ENGLISH EDITION
+Scope note: This is an original production-oriented design guide inspired by dark-fantasy themes and selected
+setting concepts. It is not a chapter-by-chapter canon encyclopedia, and it does not reproduce novel passages.
+Creature descriptions, combat systems, quests, and production templates below are design proposals. If you plan to
+commercially release a game using Shadow Slave’s protected names, characters, or specific designs, seek the
+appropriate rights.
+Cover visual: AI-generated overview board. Treat details in the artwork as illustrative concepts, not verified canon.
+
+Shadow Slave 3D Game Design Guide — English
+Page 2
+1. Artistic Direction & Visual Identity
+Core mood
+A hostile, ancient dark-fantasy world where civilization feels fragile. Build contrast between wide silent vistas and
+cramped, dangerous interiors. Avoid monochrome darkness: use slate, weathered bone, muted steel, and restrained
+accent colors such as crimson or spectral violet.
+Material language
+Weathered stone with chipped edges; corroded metal; wind-polished bone; torn cloth; dusty surfaces; wet patches
+and mineral deposits. Use decals for claw scars, cracks, moss, and old impact marks so the environment
+communicates history.
+Lighting & readability
+Use a few clear light sources: cold moonlight, distant glow, weak lanterns, reflected water, or magical accents.
+Danger zones should feel threatening without hiding enemy silhouettes. Keep volumetric fog subtle and
+performance-aware.
+Camera
+Third-person camera close enough to read attacks but far enough to understand enemy silhouettes. In exploration
+spaces, widen framing and use distant landmarks to orient the player.
+2. Environment & Location Design
+Crimson Shore — coastal nightmare concept
+A broad shore of coarse dark-red grit, like crushed stone. The ocean is nearly black with a metallic sheen; waves
+leave pale gray foam. Jagged rocks resemble enormous ribs. A distant vertical landmark pierces the fog and anchors
+navigation. Scatter ship timbers, stiff ropes, broken armor, and oversized bones. Level layout: a main beach route,
+rock-gully side paths, and a few exposed encounter pockets.
+Ruined fortified city — Dark City-style concept
+High eroded walls, roofless watchtowers, charred gates, narrow wet cobblestone streets, and black puddles. Empty
+windows read like sockets. Place toppled statues, abandoned carts, and traces of an ancient conflict. Divide the level
+into an outer wall route, market ambush lanes, a central plaza arena, and optional crypts.
+Caverns & tunnels
+Low ceilings, fractured timber supports, dripping water, and strong echo. Light should arrive in interrupted bands
+through cracks. Gameplay emphasizes sound, corner checks, constrained dodge space, and alternate crawl
+passages.
+Nightmare forest
+Twisted trees with exposed roots, sparse leaves that move in still air, and knee-high mist. Natural markings on trunks
+hint at a forgotten pattern. Branching trails can be navigated by creature tracks and audio clues; misleading sounds
+create optional risk.
+Tower / endgame fortress
+A distant monumental structure with sharp outer profiles and broken balconies. Interior progression climbs vertically
+through spiral stairs, narrow bridges, puzzle chambers, combat floors, and a final arena. Each floor should introduce
+a distinct traversal or combat rule.
+3. Nightmare Creature Visual Design
+Creature A — Carapace Scavenger (original production interpretation)
+
+Shadow Slave 3D Game Design Guide — English
+Page 3
+Silhouette: low quadruped with a layered, asymmetrical shell. The head sits recessed between plates; forelimbs are
+longer and end in hooked claws. Shell surfaces resemble chipped ceramic mixed with insect chitin. Movement: short
+burst, lateral feint, then retreat. Audio cue: gritty plate scraping before a lunge. Proposed weak points: soft joint
+membranes under the shell. Drops: shell fragments and upgrade material.
+Creature B — Armored Sentinel
+A heavy quadruped or hunched biped covered in overlapping plates. Slow turning speed, but a ground slam creates a
+short shockwave. Telegraph: shoulder rises, foot plants, then impact. Counterplay: flank during recovery, or use a
+precisely timed parry.
+Creature C — Shadow Stalker
+Long narrow body, powerful hind limbs, and a face obscured except for faint eye points. It does not vanish
+completely; it distorts nearby fog and darkens its outline. AI behavior: observe from range, test the player, then
+pounce when stamina or healing creates an opening.
+Creature D — Parasite Swarm
+A cluster of small oval-bodied creatures with delicate limbs. Individual damage is low; the threat comes from
+disruption, camera pressure, and interrupting healing. Counterplay: open space, sweeping attacks, or a bright
+environmental source.
+Elite — Echo Devourer (original concept)
+Approximate art scale: 2.5–3.5 m tall. Hollow chest with faint inner filaments; one arm heavier than the other. It
+mimics the sound of the player’s recent action to bait a response. Encounter phases: stalking, measured duel,
+enraged pressure. Give each phase clear tells and a recovery window.
+Boss — Gate Warden (original concept)
+Circular arena with broken columns around the perimeter. The boss’s body is built from stone and corroded metal; a
+weapon is integrated into one arm. Phase 1: broad sweeping attacks. Phase 2: destroys columns and changes cover.
+Phase 3: short lunges plus hazardous floor zones. Victory unlocks a shortcut or travel landmark.
+4. Combat System & Enemy AI
+Core loop
+Explore → read the enemy → bait an attack → dodge or parry → punish recovery → manage stamina and health →
+collect loot → decide whether to continue or retreat.
+Player move set
+Three-hit light chain; slow guard-breaking heavy attack; lateral and backward dodge; sprint; lock-on; timed parry;
+stagger finisher; healing action with meaningful commitment.
+Hitbox rules
+Match hitboxes to weapon arcs and limb geometry. Use clear visual/audio telegraphs. Avoid unfair tracking after a
+dodge has begun. Test attack height, range, and corner cases against varied player positions.
+AI state model
+Idle, Patrol, Investigate, Alert, Engage, Recover, Retreat. Use explicit sight/hearing ranges, cooldowns, and a leash
+distance. Enemies should react to last-known player position rather than omnisciently tracking.
+Balance starting point
+Small enemies: roughly 2–4 successful light hits. Elite: roughly 8–14 effective hits depending on build. Boss: 3
+compact phases with fair checkpoints. These are tuning hypotheses; playtesting must determine final values.
+
+Shadow Slave 3D Game Design Guide — English
+Page 4
+5. Quest, Task & Objective Design
+Main quest — Reach the Landmark
+Objectives: discover a route marker; cross the debris field; activate a gate mechanism; survive an elite encounter;
+reach a rest point. Rewards: shortcut, lore token, and access to a new zone.
+Side quest — Trace the Survivor
+Follow sparse clues such as cloth scraps, stone scratches, and distant audio. Avoid relying entirely on permanent
+waypoints. End with a meaningful choice: rescue an NPC or claim a rare resource; let the choice affect a later
+encounter.
+Collection task — Threshold Fragments
+Collect five fragments in visually distinct places: near wreckage, on a bridge, in a crypt, on an elevated platform, and
+held by an elite. Use environmental cues rather than text alone.
+Puzzle task — Silent Bells
+Three sound-based mechanisms in separate chambers. The player infers a sequence from carvings and echoes. A
+wrong input triggers a hazard pulse, not an instant kill. Reward: a shortcut door.
+Boss objective chain
+A sealed gate requires two side mechanisms. Place a breathing space and healing resource before the arena. On
+victory, play a short cinematic beat, grant loot, and unlock a travel node.
+6. Animation, Emotes & Interaction
+Idle set
+Calm breathing; checking the weapon; brushing dust from a shoulder; glancing behind after a distant sound; shifting
+into a guarded stance near danger.
+Traversal
+Walk, jog, sprint, crouch, ledge climb, vault, controlled fall, heavy landing, balance on beam, and optional swimming if
+water is playable.
+Combat reactions
+Light hit, heavy hit, stagger, guard break, knockdown, front/back get-up, death, victory pose, revive/assist.
+Social emotes
+Short greeting, beckon, head shake, bow, sarcastic clap, sit by a fire, contemplative pose, fear, restrained laugh, and
+dance. Include weapon-safe variants.
+Rigging notes
+Use a shared humanoid rig for the player. Creatures require rigs appropriate to limb count. Reserve root motion for
+heavy committed attacks; use in-place animation for quick transitions. Foot locking helps prevent sliding.
+7. Level Flow, Encounters & Checkpoints
+Landmarks
+Make a large landmark visible from two or three angles. Every landmark should lead to a gate, reward, danger, story
+clue, or route decision.
+Encounter rhythm
+
+Shadow Slave 3D Game Design Guide — English
+Page 5
+Alternate quiet exploration, clue discovery, encounter, reward pocket, short pressure beat, and safe spot. Avoid
+combat at every corner.
+Shortcuts
+One-way gate opened from the far side, dropped ladder, restored lift, or unlocked bridge. Shortcuts reduce repetition
+after death and reward spatial learning.
+Rest points
+Safe enough to regroup, with a distinctive silhouette or VFX. Avoid placing one directly beside a boss unless the
+design intentionally reduces friction.
+8. Sound & VFX Direction
+Ambient identity
+Low wind, heavy surf, distant metal creaks, intermittent insect sounds. Each biome should have a recognizable audio
+signature.
+Enemy cues
+Attach a distinct cue to each attack family. Audio should teach patterns rather than merely decorate them.
+VFX readability
+Dust on landing, sparks on parry, fog distortion during shadow movement, cracks from boss impacts. Do not obscure
+silhouettes or overwhelm the screen.
+Music
+Exploration: sparse low drones. Encounters: rising rhythm. Boss: memorable motif that changes with phases. Duck
+the music briefly for important telegraphs.
+9. Production Pipeline & Art Deliverables
+Phase 1 — Blockout
+Graybox the shore/city, main and side paths, landmark, and arena. Validate traversal before detailing.
+Phase 2 — Vertical slice
+One player character, two basic enemies, one elite, one boss, one short main quest, checkpoint, and loot loop.
+Phase 3 — Art pass
+PBR materials, modular architecture, decals, foliage, lighting, fog, and VFX. Keep a defined performance budget.
+Phase 4 — Polish
+Animation blending, camera collision, hit feedback, UI readability, sound mix, accessibility, and playtesting.
+10. Original Concept-Art Prompts
+Coastal environment
+Dark fantasy 3D environment concept art, vast crimson-black shore, coarse red stone sand, metallic dark ocean,
+rib-like jagged rocks, distant ominous vertical tower in fog, abandoned ship debris, cold moonlight, cinematic
+composition, grounded realistic materials, no text, original design.
+Ruined city
+Dark fantasy ruined fortified city, narrow wet cobblestone alleys, broken watchtowers, charred gates, empty windows,
+toppled statues, black puddles, subtle crimson accents, volumetric mist, realistic game environment concept art, no
+
+Shadow Slave 3D Game Design Guide — English
+Page 6
+text.
+Creature turnaround
+Original nightmare creature design, low quadrupedal scavenger, asymmetrical layered chitin shell, long hooked
+forelimbs, small recessed head, pale joint weak points, eerie silhouette, orthographic front side back views, neutral
+studio background, creature turnaround sheet, no text.
+Boss arena
+Dark fantasy boss arena circular stone platform, shattered pillars around perimeter, ancient gate behind, readable
+combat space, fog and moonlight, modular environment concept art, no characters, no text.
+
+Shadow Slave 3D Game Design Guide — English
+Page 7
+11. Reusable Production Templates
+Enemy record
+ID; name; category; threat tier; scale; silhouette; materials; locomotion; attacks; telegraphs; weak points; resistances;
+AI states; loot; spawn zones; audio cues; animation list.
+Location record
+ID; name; biome; mood; palette; weather; landmarks; traversal paths; encounter zones; secrets; interactables; quest
+links; lighting; material set; audio identity.
+Quest record
+ID; type; synopsis; prerequisites; objectives; order; fail states; branching choice; NPCs; encounter IDs; rewards;
+completion trigger; journal text.
+Attack record
+ID; startup frames; active frames; recovery; range; arc; damage; poise; tracking; cancel windows; VFX/SFX;
+counterplay; test cases.
+Emote record
+ID; duration; loop; root movement; facial pose; weapon handling; multiplayer visibility; cancel conditions; animation
+source.
+12. Asset Acceptance Checklist
+Environment
+Is the route readable? Is the landmark visible? Are materials distinct? Are safe pockets present? Is performance
+within budget?
+Creature
+Is the silhouette recognizable at distance? Are attacks readable? Is the weak point understandable? Does animation
+avoid clipping?
+Quest
+Is the objective clear without constant waypoint reliance? Is progress feedback present? Are fail states
+understandable? Is the reward appropriate?
+Combat
+Are hitboxes fair? Are dodge/parry learnable? Is stamina management engaging? Does the camera avoid wall
+obstruction?
+13. Reference Links for Research (verify details; do not copy
+text)
+https://vortexscans.org/series/shadow-slave/chapter-1
+https://shadowslave.fandom.com/wiki/Shadow_Slave_Wiki
+https://shadowslave.fandom.com/wiki/Nightmare_Creatures
+https://shadowslave.fandom.com/wiki/Locations
+This is an expanded initial design bible, not an exhaustive canon index for every novel chapter. A chapter-by-chapter
+reference should be developed in scoped installments and should avoid reproducing copyrighted text.

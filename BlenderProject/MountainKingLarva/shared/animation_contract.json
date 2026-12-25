@@ -1,0 +1,68 @@
+{
+ "fps": 30,
+ "root_motion": "OFF. The brain (CharacterController) owns all displacement; clips are authored in place. Leap/lunge travel is driven by the brain along a committed path, timed to the clip's events.",
+ "naming": "Larva_<Group>_<Name>",
+ "clips": {
+  "locomotion": [
+   "Idle",
+   "IdleAlert",
+   "IdleFeed",
+   "WalkStalk",
+   "Walk",
+   "Trot",
+   "Sprint",
+   "SprintStart",
+   "SprintStop",
+   "StrafeL",
+   "StrafeR",
+   "Back",
+   "TurnL90",
+   "TurnR90",
+   "Turn180"
+  ],
+  "combat": [
+   "ClawL",
+   "ClawR",
+   "DoubleSlash",
+   "LeapWindup",
+   "LeapAir",
+   "LeapLand",
+   "Bite",
+   "TailSweepL",
+   "TailSweepR",
+   "Frenzy",
+   "Screech",
+   "MissRecover"
+  ],
+  "reactions": [
+   "HitL",
+   "HitR",
+   "HitHead",
+   "Stagger",
+   "Knockdown",
+   "GetUp",
+   "DeathFwd",
+   "DeathSide"
+  ],
+  "narrative": [
+   "HostDormant",
+   "Awaken",
+   "Transform",
+   "FirstScreech",
+   "FeedInterrupt"
+  ]
+ },
+ "events": {
+  "Telegraph": "string attack id",
+  "Commit": "attack id (rotation locks)",
+  "HitboxOn": "ClawL|ClawR|Jaw|Tail|Leap",
+  "HitboxOff": "same ids",
+  "Recover": "",
+  "Footstep": "ForeL|ForeR|HindL|HindR",
+  "ClawScrape": "L|R",
+  "Land": "",
+  "Vocal": "Breath|Screech|Hiss|Pain|Death",
+  "DeathDone": ""
+ },
+ "phase1_status": "contract only; no clips authored yet"
+}

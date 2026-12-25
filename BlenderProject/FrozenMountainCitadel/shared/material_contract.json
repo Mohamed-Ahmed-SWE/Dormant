@@ -1,0 +1,264 @@
+{
+ "materials": {
+  "M_Snow": {
+   "set": "snow_02",
+   "tint": [
+    0.74,
+    0.76,
+    0.8
+   ],
+   "scale": 0.25,
+   "snow": 0.0,
+   "rough": 0.72,
+   "unity": [
+    "snow_02",
+    [
+     0.8,
+     0.82,
+     0.86
+    ],
+    4,
+    0.0
+   ]
+  },
+  "M_FrozenRock": {
+   "set": "dark_rock",
+   "tint": [
+    0.55,
+    0.55,
+    0.58
+   ],
+   "scale": 0.12,
+   "snow": 0.5,
+   "rough": 0.85,
+   "unity": [
+    "dark_rock",
+    [
+     0.82,
+     0.82,
+     0.86
+    ],
+    6,
+    0.5
+   ]
+  },
+  "M_RoughStone": {
+   "set": "castle_wall_slates",
+   "tint": [
+    0.44,
+    0.45,
+    0.47
+   ],
+   "scale": 0.35,
+   "snow": 0.45,
+   "rough": 0.88,
+   "unity": [
+    "castle_wall_slates",
+    [
+     0.62,
+     0.63,
+     0.66
+    ],
+    3,
+    0.35
+   ]
+  },
+  "M_CarvedStone": {
+   "set": "rock_face_03",
+   "tint": [
+    0.36,
+    0.37,
+    0.4
+   ],
+   "scale": 0.4,
+   "snow": 0.3,
+   "rough": 0.8,
+   "unity": [
+    "rock_face_03",
+    [
+     0.52,
+     0.53,
+     0.56
+    ],
+    2.5,
+    0.3
+   ]
+  },
+  "M_Paving": {
+   "set": "cobblestone_large_01",
+   "tint": [
+    0.44,
+    0.45,
+    0.47
+   ],
+   "scale": 0.3,
+   "snow": 0.25,
+   "rough": 0.85,
+   "unity": [
+    "cobblestone_large_01",
+    [
+     0.62,
+     0.63,
+     0.66
+    ],
+    3,
+    0.25
+   ]
+  },
+  "M_AgedWood": {
+   "set": "weathered_planks",
+   "tint": [
+    0.62,
+    0.52,
+    0.42
+   ],
+   "scale": 0.7,
+   "snow": 0.35,
+   "rough": 0.85,
+   "unity": [
+    "weathered_planks",
+    [
+     0.82,
+     0.72,
+     0.62
+    ],
+    1.6,
+    0.35
+   ]
+  },
+  "M_RustyIron": {
+   "set": null,
+   "tint": [
+    0.24,
+    0.14,
+    0.09
+   ],
+   "metal": 0.7,
+   "rough": 0.55,
+   "frost": 0.2
+  },
+  "M_TornFabric": {
+   "set": null,
+   "tint": [
+    0.36,
+    0.05,
+    0.05
+   ],
+   "rough": 0.9,
+   "snow": 0.15
+  },
+  "M_Canvas": {
+   "set": null,
+   "tint": [
+    0.56,
+    0.5,
+    0.4
+   ],
+   "rough": 0.95,
+   "snow": 0.45
+  },
+  "M_Rope": {
+   "set": null,
+   "tint": [
+    0.42,
+    0.34,
+    0.24
+   ],
+   "rough": 0.95
+  },
+  "M_Ice": {
+   "set": null,
+   "tint": [
+    0.62,
+    0.78,
+    0.92
+   ],
+   "rough": 0.06,
+   "transmission": 0.55,
+   "emission": [
+    0.25,
+    0.45,
+    0.7
+   ],
+   "emission_strength": 0.15
+  },
+  "M_Ember": {
+   "set": null,
+   "tint": [
+    0.05,
+    0.03,
+    0.02
+   ],
+   "emission": [
+    1.0,
+    0.42,
+    0.12
+   ],
+   "emission_strength": 6.0
+  },
+  "M_Stain": {
+   "set": null,
+   "tint": [
+    0.18,
+    0.03,
+    0.03
+   ],
+   "rough": 0.4
+  },
+  "M_Terrain": {
+   "set": "dark_rock",
+   "tint": [
+    0.5,
+    0.5,
+    0.53
+   ],
+   "scale": 0.12,
+   "snow": 0.8,
+   "rough": 0.88,
+   "note": "FN_Mask: R trail, G camp"
+  },
+  "M_Distant": {
+   "set": "dark_rock",
+   "tint": [
+    0.4,
+    0.4,
+    0.44
+   ],
+   "scale": 0.03,
+   "snow": 0.85,
+   "rough": 0.9
+  },
+  "M_Collision": {
+   "tint": [
+    1,
+    0,
+    1
+   ]
+  },
+  "M_Greybox": {
+   "tint": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "M_PineNeedles": {
+   "set": null,
+   "tint": [
+    0.06,
+    0.12,
+    0.09
+   ],
+   "rough": 0.8,
+   "snow": 0.6
+  }
+ },
+ "palette": {
+  "rock": "charcoal black (dark_rock)",
+  "stone": "slate grey",
+  "snow": "dirty white",
+  "moon": "pale blue-white",
+  "sky": "dark navy",
+  "fire": "restrained amber"
+ }
+}
