@@ -16,7 +16,11 @@ It needs 64-bit Windows and a graphics card with DirectX 12 or 11. If Windows sh
 
 ## Intro film
 
-[![Watch the intro film](docs/screenshots/film.png)](docs/video/Dormant-Intro.mp4)
+
+
+https://github.com/user-attachments/assets/93174f52-924b-4673-9af4-a1837fcb033a
+
+
 
 [Download the intro film](docs/video/Dormant-Intro.mp4) (1 minute 41 seconds, with English narration)
 
